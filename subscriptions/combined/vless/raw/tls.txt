@@ -21,6 +21,7 @@ vless://51a1fd52-fd88-4905-a976-35e44be28e4b@pl.flen-vpn.xyz:8443?encryption=non
 vless://65ab83f1-a5c5-0001-9cb9-3a24762fd4b9@81.177.219.5:443?type=raw&security=tls&fp=firefox&sni=udhyobgesvdlfftypb.fcloudservices.site#%40vpn_fortuna
 vless://7131f38f-9a4a-4e38-ae1d-aa9e132265ea@104.168.30.161:443/?type=raw&encryption=none&security=tls&sni=proxy.wastech.org#%40vpn_fortuna
 vless://7131f38f-9a4a-4e38-ae1d-aa9e132265ea@proxy.wastech.org:443/?type=raw&encryption=none&security=tls&sni=proxy.wastech.org&fp=chrome#%40vpn_fortuna
+vless://826f9b11-2dae-0001-a4ee-8fd6a0871927@81.177.219.2:443?type=raw&security=tls&fp=firefox&sni=bbrhmzjxidqzvbtorr.fcloudservices.site#%40vpn_fortuna
 vless://8bc73eae-38eb-4d6b-8a63-855d1aa14cfa@static.54.132.13.49.clients.your-server.de:8443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=static.54.132.13.49.clients.your-server.de#%40vpn_fortuna
 vless://91e120bc-159a-4390-b4e1-197b19602ea0@87.120.126.205:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=sub.sbrf-cdn342.ru&fp=chrome#%40vpn_fortuna
 vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@46.229.243.69:8443/?type=raw&encryption=none&security=tls&sni=cdn7-39.vk-cdnvideo.com&fp=chrome#%40vpn_fortuna
@@ -34,12 +35,11 @@ vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?encry
 vless://c08f0056-7a6d-4931-813b-aaa3cdd00aed@node-uk.connectsuite.org:8443?encryption=none&type=raw&headerType=none&security=tls#%40vpn_fortuna
 vless://c2331311-c9fd-4af9-8f34-7a9edcee3b92@fi.quic.best:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=tls&alpn=h2%2Ch3&fp=chrome&sni=fi.quic.best#%40vpn_fortuna
 vless://c2331311-c9fd-4af9-8f34-7a9edcee3b92@fi.quic.best:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=tls&fp=chrome&sni=fi.quic.best#%40vpn_fortuna
-vless://d390c3d4-4a6d-45a3-9ad1-1743e789ea53@95.163.181.82:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=vq7x2d.psiswldqkbkd.bid&type=raw#%40vpn_fortuna
+vless://d390c3d4-4a6d-45a3-9ad1-1743e789ea53@95.163.181.82:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=vq7x2d.psiswldqkbkd.bid#%40vpn_fortuna
 vless://d3ad7253-2dbd-42fd-9b07-04caea38de54@cdn-dynmedia.shalana.shop:443?security=tls&type=raw&sni=cdn-dynmedia.shalana.shop&fp=chrome&encryption=none#%40vpn_fortuna
 vless://e6d8d743-a9bc-48c9-be99-8f3cc94d16e1@ako.pagate.top:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=ako.pagate.top&fp=chrome#%40vpn_fortuna
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@app.streamru29.net:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=app.streamru29.net#%40vpn_fortuna
 vless://fa44c992-c27d-41b9-8831-2db3c7d5bacc@app.streamru19.net:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=app.streamru19.net#%40vpn_fortuna
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2053?flow=xtls-rprx-vision&security=tls&sni=185.125.50.21&type=raw#%40vpn_fortuna
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@94.159.98.82:2053?flow=xtls-rprx-vision&security=tls&sni=94.159.98.82&type=raw#%40vpn_fortuna
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.20:8443?alpn=h2&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=raw#%40vpn_fortuna
 vless://nasnet@57.129.64.102:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=nasnet-5712964102-direct.sharghdaily.co&alpn=h2%2Chttp%2F1.1&fp=randomized#%40vpn_fortuna
