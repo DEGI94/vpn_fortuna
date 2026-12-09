@@ -1,11 +1,3 @@
-trojan://telegram-id-directvpn@3.9.220.37:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2058a9d20474712ebf
-trojan://telegram-id-directvpn@3.96.122.222:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%207ac2067b04cfa23a
-trojan://telegram-id-directvpn@3.96.122.222:22222?security=tls&sni=trojan.burgerip.co.uk&type=tcp&alpn=http/1.1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20123a0090553f2609
-trojan://telegram-id-directvpn@3.96.217.9:22222?security=tls&sni=trj.rollingnext.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20bb55d201b75323b5
-trojan://telegram-id-directvpn@3.97.199.230:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20f2d4cce865d5f335
-trojan://telegram-id-directvpn@3.97.210.171:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2020683c18d9361b6c
-trojan://telegram-id-directvpn@3.97.251.101:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20af32ad47387ce314
-trojan://telegram-id-directvpn@3.97.251.101:22222?security=tls&sni=trojan.burgerip.co.uk&type=tcp&alpn=http/1.1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%207836a58c398df9bf
 trojan://telegram-id-directvpn@3.97.251.101:22222?sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20bf09ec727bf84bb4
 trojan://telegram-id-directvpn@34.210.47.105:22222?security=tls&sni=trj.rollingnext.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20b69478ced5801de6
 trojan://telegram-id-directvpn@34.219.52.119:22222?security=tls&sni=trj.rollingnext.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2081c762c7f0e22175
@@ -498,3 +490,11 @@ trojan://ttfang@50.62.89.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3
 trojan://ttfang@50.62.90.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20ccbbf00dadd3dca3
 trojan://ttfang@50.62.91.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%202a78d6151f6f4d64
 trojan://ttfang@62.72.166.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%209570f8094528fd5a
+trojan://ttfang@63.141.128.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2058f5ed4febe22e0d
+trojan://ttfang@66.225.252.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20043ab4bd329cbcbb
+trojan://ttfang@66.235.200.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%204d4275fe81fa6465
+trojan://ttfang@66.45.118.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%208e9ec03643f25188
+trojan://ttfang@66.81.247.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2037399eb5a40a1d94
+trojan://ttfang@69.84.182.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20c617876b65fd6e2b
+trojan://ttfang@72.167.230.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%209a0845a5b8018165
+trojan://ttfang@72.167.241.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#%40vpn_fortuna%20%7C%20TROJAN%20%7C%206f0a9ae0a91c99e5
