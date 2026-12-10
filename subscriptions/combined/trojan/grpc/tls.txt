@@ -18,10 +18,12 @@ trojan://FuUaWS3YWG@38.175.201.156:2053?security=tls&sni=Crunch.floorshoping22.c
 trojan://FuUaWS3YWG@38.175.201.156:2053?security=tls&sni=Crunch.floorshoping22.com&type=grpc#%40vpn_fortuna
 trojan://FuUaWS3YWG@Crunch.floorshoping22.com:2053?mode=multi&security=tls&alpn=h2&fp=chrome&type=grpc&sni=Crunch.floorshoping22.com#%40vpn_fortuna
 trojan://FuUaWS3YWG@crunch.floorshoping22.com:2053/?type=grpc&security=tls&sni=Crunch.floorshoping22.com&alpn=h2&fp=chrome#%40vpn_fortuna
+trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@31.77.13.118:443?security=tls&sni=smotry.sream-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=3ac4c20043&grpc-service-name=3ac4c20043#%40vpn_fortuna
 trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@45.15.141.189:443?security=tls&sni=main.rf-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%40vpn_fortuna
 trojan://Lar3HXz16D@104.21.48.1:443/?type=grpc&security=tls&sni=tabnak.twn24.ir#%40vpn_fortuna
 trojan://MDYVt6HgSqB7d537GPQXjk6Rk0E4RxWo@31.77.168.21:443?mode=gun&serviceName=ajv&sni=d3-de2.cloud-cdn.xyz&type=grpc#%40vpn_fortuna
 trojan://MDYVt6HgSqB7d537GPQXjk6Rk0E4RxWo@31.77.168.33:443?mode=gun&security=tls&alpn=h2&insecure=0&type=grpc&serviceName=ajv&allowInsecure=0&sni=d3-de2.cloud-cdn.xyz#%40vpn_fortuna
+trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?alpn=h2&fp=firefox&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%40vpn_fortuna
 trojan://Vv_seVKb5HuKLQn2DJdW7sCee5KJf2sv@45.89.196.146:443?security=tls&sni=info.cdn-ui.info&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%40vpn_fortuna
 trojan://Z9LNB8WzJa@104.21.15.33:2087/?type=grpc&serviceName=%2F%F0%9F%86%94%40M3HDIO1&security=tls&sni=support.sabapardaziran.ir&fp=chrome#%40vpn_fortuna
 trojan://b9e82117-ed3a-4098-8153-100ca12aa523@104.17.228.60:443/?type=grpc&security=tls&sni=hdfy5persiaserverc1.afsharidempire.uk#%40vpn_fortuna
@@ -50,3 +52,7 @@ trojan://mainssh-niwrhf87@95.179.246.122:443?security=tls&sni=getgrpc.mainssh.xy
 trojan://mainssh-niwrhf87@95.179.246.122:443/?type=grpc&serviceName=trojangrpc&security=tls&sni=getgrpc.mainssh.xyz#%40vpn_fortuna
 trojan://qQE5Yl3oU5@104.21.48.6:2087/?type=grpc&serviceName=%2F%F0%9F%86%94%40M3HDIO1&security=tls&sni=iran.farsonline24.ir&fp=chrome#%40vpn_fortuna
 trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443?security=tls&sni=cdn-21.gsmxreality.com&type=grpc&serviceName=443trojan#%40vpn_fortuna
+trojan://tJe25m48BK2MzYS-UZ3S_U6GgTvr8SX1@31.77.138.59:443?alpn=h2&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%22192%22%2C%22lengths%22%3A%5B%22192%22%2C%22192%22%5D%2C%22maxSplit%22%3A%223%22%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%40vpn_fortuna
+trojan://tJe25m48BK2MzYS-UZ3S_U6GgTvr8SX1@31.77.138.59:443?alpn=h2&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22length%22%3A%22512%22%2C%22maxSplit%22%3A%222%22%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%40vpn_fortuna
+trojan://tJe25m48BK2MzYS-UZ3S_U6GgTvr8SX1@31.77.138.59:443?alpn=h2&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2210-20%22%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%40vpn_fortuna
+trojan://tJe25m48BK2MzYS-UZ3S_U6GgTvr8SX1@31.77.138.59:443?security=tls&sni=fl.global-cdn.org&type=grpc&serviceName=ajv#%40vpn_fortuna
