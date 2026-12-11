@@ -22,6 +22,7 @@ trojan://MDYVt6HgSqB7d537GPQXjk6Rk0E4RxWo@31.77.168.21:443?mode=gun&serviceName=
 trojan://MDYVt6HgSqB7d537GPQXjk6Rk0E4RxWo@31.77.168.33:443?mode=gun&security=tls&alpn=h2&insecure=0&type=grpc&serviceName=ajv&allowInsecure=0&sni=d3-de2.cloud-cdn.xyz#%40vpn_fortuna
 trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?allowInsecure=0&sni=fl.global-cdn.org&alpn=h2&type=grpc&serviceName=ajv#%40vpn_fortuna
 trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?alpn=h2&fp=firefox&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%40vpn_fortuna
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#%40vpn_fortuna
 trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?alpn=h2&fp=chrome&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%40vpn_fortuna
 trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv#%40vpn_fortuna
 trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#%40vpn_fortuna
@@ -37,7 +38,7 @@ trojan://c65dbe85-354d-4892-909d-2b288830ee37@1744156156.tencentapp.cn:2083/?typ
 trojan://c65dbe85-354d-4892-909d-2b288830ee37@1744156156.tencentapp.cn:2087/?type=grpc&serviceName=m3u8&security=tls&sni=1744156312.speed.laxvara.china.nicchina.pp.ua#%40vpn_fortuna
 trojan://c65dbe85-354d-4892-909d-2b288830ee37@1744156156.tencentapp.cn:2096/?type=grpc&serviceName=m3u8&security=tls&sni=1744156312.speed.nycvara.china.nicchina.pp.ua#%40vpn_fortuna
 trojan://c65dbe85-354d-4892-909d-2b288830ee37@1751511556.tencentapp.cn:2083/?type=grpc&serviceName=m3u8&security=tls&sni=1751511679.speed.laxvara.china.nicchina.pp.ua#%40vpn_fortuna
-trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=chrome&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#%40vpn_fortuna
+trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#%40vpn_fortuna
 trojan://db19fc68-c027-4641-a8eb-eed3e1065c8a@146.70.158.111:443?security=tls&sni=amin.karkas1.ir&type=grpc&serviceName=6vuNVgOFnqUEvj0rcXIcStL#%40vpn_fortuna
 trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?allowInsecure=1&sni=msl-fl-100.marshonet.store&alpn=h2&type=grpc&serviceName=trgrpc#%40vpn_fortuna
 trojan://mainssh-ddoejfv14@108.61.170.104:443?security=tls&sni=frtgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#%40vpn_fortuna
@@ -53,3 +54,4 @@ trojan://mainssh-niwrhf87@95.179.246.122:443/?type=grpc&serviceName=trojangrpc&s
 trojan://qQE5Yl3oU5@104.21.48.6:2087/?type=grpc&serviceName=%2F%F0%9F%86%94%40M3HDIO1&security=tls&sni=iran.farsonline24.ir&fp=chrome#%40vpn_fortuna
 trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443?security=tls&sni=cdn-21.gsmxreality.com&type=grpc&serviceName=443trojan#%40vpn_fortuna
 trojan://wmE07TDrSE4z1-c6weJurQP827HLp6wQ@31.77.138.59:443?security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#%40vpn_fortuna
+trojan://wmE07TDrSE4z1-c6weJurQP827HLp6wQ@31.77.138.59:443?sni=fl.global-cdn.org&fp=firefox&alpn=h2&grpc-service-name=ajv&type=grpc&serviceName=ajv#%40vpn_fortuna

@@ -1,7 +1,6 @@
 vless://00000000-0000-0000-0000-000000000000@1.1.1.1:443?path=/?TELEGRAM--v2ray_configs_pools?ed=512&security=tls&encryption=none&insecure=0&host=1.1.1.1&type=ws&allowInsecure=0&sni=1.1.1.1#%40vpn_fortuna
 vless://00000000-0000-0000-0000-000000000000@1.1.1.1:443?encryption=none&security=tls&type=ws&host=1.1.1.1&path=/&sni=1.1.1.1#%40vpn_fortuna
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:443?security=none&type=ws&path=/#%40vpn_fortuna
-vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?encryption=none&security=tls&sni=aszbk-ru-78dc.my-fade.cloud&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&amp;encryption=none&amp;insecure=0&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
@@ -9,7 +8,6 @@ vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?encryption=none&s
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?type=tcp&security=tls&fp=chrome&sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?type=tcp&security=tls&fp=qq&sni=aszbk-ru-78dc.my-fade.cloud&packetEncoding=none#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?type=tcp&security=tls&fp=qq&sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
-vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&host=wccfu-ru-79dc.my-fade.cloud&headerType=none&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=wccfu-ru-79dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&amp;encryption=none&amp;insecure=0&amp;host=wccfu-ru-79dc.my-fade.cloud&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=wccfu-ru-79dc.my-fade.cloud#%40vpn_fortuna
@@ -19,7 +17,6 @@ vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encr
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?security=tls&encryption=none&headerType=none&type=tcp&sni=wccfu-ru-79dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=tcp&security=tls&fp=firefox&sni=wccfu-ru-79dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=tcp&security=tls&fp=qq&sni=wccfu-ru-79dc.my-fade.cloud&packetEncoding=none#%40vpn_fortuna
-vless://00000000-0000-0001-0000-000000000000@176.108.253.141:443?encryption=none&security=tls&sni=ouvlfjgijrshkcinmb.fcloudservices.site&fp=firefox&type=tcp#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@176.108.253.141:443?type=tcp&security=tls&sni=ouvlfjgijrshkcinmb.fcloudservices.site#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@176.114.83.149:443?encryption=none&security=tls&sni=ybozcecwygfzwnshos.fcloudservices.site&alpn=h2%2C%20http%2F1.1&fp=firefox&type=tcp&headerType=none#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@176.114.83.149:443?type=tcp&security=tls&sni=ybozcecwygfzwnshos.fcloudservices.site#%40vpn_fortuna
@@ -31,11 +28,12 @@ vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?security=tls&alpn
 vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?flow=&type=tcp&headerType=none&security=tls&sni=akzvjfpucditncujua.fcloudservices.site&alpn=http/1.1,h2&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&sni=akzvjfpucditncujua.fcloudservices.site#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@45.10.43.219:8443?alpn=http%2F1.1&fp=firefox&host=xzhridtnihtmtgdoic.my-fade.cloud&path=%2Fsession&security=tls&sni=xzhridtnihtmtgdoic.my-fade.cloud&type=ws#%40vpn_fortuna
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=firefox#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&type=tcp&packetEncoding=xudp&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&fp=chrome&encryption=none#%40vpn_fortuna
+vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=firefox&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=ios&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?type=ws&security=tls&encryption=none&sni=trx.tools&path=%2Fsession&host=api.14887277.xyz&alpn=http/1.1&fp=chrome#%40vpn_fortuna
+vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?type=ws&security=tls&fp=chrome&sni=bioton-trade.ru&host=fade.api.14887277.xyz#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443/?type=ws&encryption=none&flow=&host=api.14887277.xyz&path=%2Fsession&security=tls&sni=bioton-trade.ru&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443/?type=ws&encryption=none&flow=&host=api.14887277.xyz&path=%2Fsession-ws&security=tls&sni=bioton-trade.ru&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-4000-8000-000000000000@115.22.218.151:12195?encryption=none&host=8venkitv0morluet2u.cctg.xx.kg&path=%2F%40Marisa_kristi&security=tls&sni=8venkitv0morluet2u.cctg.xx.kg&type=ws#%40vpn_fortuna
@@ -98,3 +96,5 @@ vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.7.18:443/?type=ws&encryption
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443/?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?path=/vl/uS3nCneDSYbdF04CAp?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=f2AU50vwMiGE9OFTDa.NEtiZO14.WORkERs.DEv#%40vpn_fortuna
+vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?&security=tls&fp=chrome&sni=f2au50vwmige9oftda.netizo14.workers.dev&type=ws&headerType=none&host=f2au50vwmige9oftda.netizo14.workers.dev&path=%2Fvl%2FuS3nCneDSYbdF04CAp%3Fed#%40vpn_fortuna
+vless://0050dd81-65fb-439c-abf6-c4c609205c44@172.67.182.80:443?path=%2Fvl%2Fe0BN8sjMhlKHJo6UNGRwuI3kOb1I%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET%3Fed&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=F2aU50vwmIGE9oFtda.netIZO14.WOrkErs.Dev#%40vpn_fortuna

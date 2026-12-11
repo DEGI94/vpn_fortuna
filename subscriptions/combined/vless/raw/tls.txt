@@ -1,9 +1,12 @@
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?type=raw&security=tls&fp=qq&sni=wccfu-ru-79dc.my-fade.cloud&packetEncoding=none#%40vpn_fortuna
+vless://01af98a1-d636-45ef-91f7-379392b89d82@ser4.plasmoon.ir:2070?type=raw&security=tls&fp=chrome&sni=tun2.plasmoon.ir#%40vpn_fortuna
 vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.219.212.164:80?type=raw&security=tls&flow=xtls-rprx-vision&fp=edge&sni=de.drom-buy.help#%40vpn_fortuna
-vless://0de8519e-aa8e-4024-9aa4-ad9f29a2941d@87.228.32.194:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=photo.mensnewspaper.online&type=raw#%40vpn_fortuna
+vless://0de8519e-aa8e-4024-9aa4-ad9f29a2941d@87.228.32.194:443?alpn=http%252F1.1&encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=photo.mensnewspaper.online&type=raw#%40vpn_fortuna
+vless://0de8519e-aa8e-4024-9aa4-ad9f29a2941d@87.228.32.194:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=edge&sni=photo.mensnewspaper.online#%40vpn_fortuna
+vless://0de8519e-aa8e-4024-9aa4-ad9f29a2941d@87.228.32.194:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=photo.mensnewspaper.online#%40vpn_fortuna
 vless://109fe686-024c-48cf-8f74-6a8e938a0464@24c-48cf-8-de-d.vitaminp.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir#%40vpn_fortuna
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.251.238:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=24c-48cf-8-de-d.vitaminp.ir#%40vpn_fortuna
 vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=vk.mensnewspaper.ru&type=raw#%40vpn_fortuna
-vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#%40vpn_fortuna
 vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=vk.mensnewspaper.ru#%40vpn_fortuna
 vless://111230c1-6324-48cd-96f9-e35354de6da1@5.178.85.33:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=ios&sni=vk.mensnewspaper.ru#%40vpn_fortuna
 vless://1d69b662-74b4-0001-8353-7c48e11ab9cd@br-83-ru.netzrun.at:443?type=raw&security=tls&flow=xtls-rprx-vision&sni=br-83-ru.netzrun.at&fp=firefox#%40vpn_fortuna
@@ -32,6 +35,7 @@ vless://c2331311-c9fd-4af9-8f34-7a9edcee3b92@fi.quic.best:443?encryption=none&fl
 vless://c2331311-c9fd-4af9-8f34-7a9edcee3b92@fi.quic.best:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=tls&fp=chrome&sni=fi.quic.best#%40vpn_fortuna
 vless://d3ad7253-2dbd-42fd-9b07-04caea38de54@cdn-dynmedia.shalana.shop:443?security=tls&type=raw&sni=cdn-dynmedia.shalana.shop&fp=chrome&encryption=none#%40vpn_fortuna
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?type=raw&security=tls&fp=firefox&sni=hy.cksurge.ir#%40vpn_fortuna
+vless://de5cba37-6808-4f66-ae1f-184d51af0ed6@static.55.72.238.62.clients.your-server.de:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=static.6.55.222.5.clients.your-server.de#%40vpn_fortuna
 vless://e6d8d743-a9bc-48c9-be99-8f3cc94d16e1@ako.pagate.top:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=ako.pagate.top&fp=chrome#%40vpn_fortuna
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.20:8443?alpn=h2&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=raw#%40vpn_fortuna
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2053?flow=xtls-rprx-vision&security=tls&sni=185.125.50.21&type=raw#%40vpn_fortuna
 vless://nasnet@57.129.64.102:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=nasnet-5712964102-direct.sharghdaily.co&alpn=h2%2Chttp%2F1.1&fp=randomized#%40vpn_fortuna
