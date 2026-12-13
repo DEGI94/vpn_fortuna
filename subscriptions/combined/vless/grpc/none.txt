@@ -7,7 +7,6 @@ vless://0058c215-ab1e-400c-a403-b5b2fda7e846@46.225.239.50:2096/?type=grpc&encry
 vless://02c05088-fcb4-4366-b8d3-98d68c7bdb98@37.221.110.245:2085?encryption=none&security=none&type=grpc&mode=gun&authority=&serviceName=vless#%40vpn_fortuna
 vless://02fc8aa4-05fa-4c6a-bc39-82b5b6201156@171.22.26.124:8081?type=grpc&serviceName=&authority=&security=none#%40vpn_fortuna
 vless://02fc8aa4-05fa-4c6a-bc39-82b5b6201156@171.22.26.124:8081?security=none&type=grpc#%40vpn_fortuna
-vless://037d86af-b5a1-4e66-9c6f-978f4dcfb2f8@213.182.201.92:3090?type=grpc&mode=multi&serviceName=vless#%40vpn_fortuna
 vless://04ee542f-1e0f-5235-9ad0-3ab2d336fb5c@45.89.55.188:8880?mode=gun&security=none&encryption=none&type=grpc&serviceName=vless-grpc#%40vpn_fortuna
 vless://055445f8-168c-4e74-f574-70ad1e53ed63@194.147.35.208:9091?mode=gun&security=none&encryption=none&type=grpc&serviceName=vless9091#%40vpn_fortuna
 vless://061277e0-aea4-449c-bbeb-05a55fa825df@TLS.zeoaeriedo-saioesrio.ir:2000?mode=gun&security=none&encryption=none&type=grpc&serviceName=%2F%40TLS_v2ray-------%40TLS_v2ray-------%40TLS_v2ray-------%40TLS_v2ray-------%40TLS_v2ray-------%40TLS_v2ray-------%40TLS_v2ray#%40vpn_fortuna
@@ -29,7 +28,6 @@ vless://22027895-7cc2-4785-bcf4-d15eccd7e30b@TLS.zeoaeriedo-saioesrio.ir:2000?mo
 vless://22027895-7cc2-4785-bcf4-d15eccd7e30b@TLS.zeoaeriedo-saioesrio.ir:2000/?type=grpc&serviceName=/@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray&authority=&security=none#%40vpn_fortuna
 vless://2354edf8-4d7f-445a-9454-cc8524ba5f0f@land.mobicall.ir:42370?type=grpc&serviceName=@vpn_land_official@vpn_land_official@vpn_land_official&authority=&security=none#%40vpn_fortuna
 vless://26a45f68-0dd0-4952-ab1e-2c3d023d2431@45.129.185.185:2087?sni=dash.cloudflare.com&type=grpc&fp=firefox&pbk=StgXQYbkKSkAHHzakVldKHVmrBXhe_J87e7bydUIOGw&sid=83cdb009#%40vpn_fortuna
-vless://272873a7-b0aa-47b0-81a3-c78c60d78dde@93.190.9.149:3090?type=grpc&mode=multi&serviceName=vless#%40vpn_fortuna
 vless://2928b6cd-a3f0-44d9-bdfe-71bbb4706326@104.143.219.90:3090?mode=multi&security=none&encryption=none&type=grpc&serviceName=vless#%40vpn_fortuna
 vless://2928b6cd-a3f0-44d9-bdfe-71bbb4706326@80.243.228.51:2085?mode=multi&security=none&encryption=none&type=grpc&serviceName=vless#%40vpn_fortuna
 vless://2bb0eee3-ee05-467a-9705-86cdff7b988a@land.mobicall.ir:42370?type=grpc&serviceName=@vpn_landbot@vpn_landbot@vpn_landbot&authority=&security=none#%40vpn_fortuna
@@ -42,6 +40,7 @@ vless://2cabfe1d-620d-46fc-bfd6-2452bbeff1c2@35.171.141.199:80?security=none&typ
 vless://2ee2a715-d541-416a-8713-d66567448c2e@91.98.193.27:443/?type=grpc&encryption=none&flow=#%40vpn_fortuna
 vless://2ee2a715-d541-416a-8713-d66567448c2e@91.98.231.130:443/?type=grpc&encryption=none&flow=#%40vpn_fortuna
 vless://2ee2a715-d541-416a-8713-d66567448c2e@91.98.39.30:443/?type=grpc&encryption=none&flow=#%40vpn_fortuna
+vless://2ee2a715-d541-416a-8713-d66567448c2e@91.99.82.11:443?mode=gun&security=none&encryption=none&type=grpc#%40vpn_fortuna
 vless://2f213d34-c9bd-4caa-876c-1242a1b91f1f@157.180.19.140:8880?type=grpc&serviceName=@FUM_ai_bot&authority=@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala&security=none#%40vpn_fortuna
 vless://307bb9c3-50c1-440f-a946-16be6aea2224@104.143.219.15:3090?encryption=none&security=none&type=grpc&authority=&serviceName=vless&mode=multi#%40vpn_fortuna
 vless://378d5714-5101-4740-85eb-f42b59ee763d@194.182.79.46:14888?encryption=none&security=none&type=grpc&authority=&serviceName=ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON%3Fed%3D2048&mode=gun#%40vpn_fortuna
@@ -66,7 +65,6 @@ vless://4c2f954e-665d-4c36-b7ef-dc3053b7b8d2@151.101.3.8:80?type=grpc&serviceNam
 vless://50922b4b-166c-4cca-8ba1-ef91c5f32d2f@157.180.94.33:8880?type=grpc&serviceName=@cephalon_ai_bot&authority=@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala&security=none#%40vpn_fortuna
 vless://51d4f93b-e314-40d6-a49b-50d560981a2a@45.144.49.56:2052?type=grpc&serviceName=8880vless#%40vpn_fortuna
 vless://5386cd46-5736-4451-b9ab-81cecf23c85c@213.182.201.52:3090?encryption=none&security=none&type=grpc&authority=&serviceName=vless&mode=multi#%40vpn_fortuna
-vless://5386cd46-5736-4451-b9ab-81cecf23c85c@213.182.201.52:3090?mode=multi&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=&encryption=none&type=grpc&serviceName=vless#%40vpn_fortuna
 vless://5386cd46-5736-4451-b9ab-81cecf23c85c@213.182.201.52:3090?mode=multi&security=&encryption=none&type=grpc&serviceName=vless#%40vpn_fortuna
 vless://53bdec1d-b3bc-4a68-b2b3-0d2585e0aceb@TLS.zeoaeriedo-saioesrio.ir:2000/?type=grpc&serviceName=/@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray&authority=&security=none#%40vpn_fortuna
 vless://544fd060-a593-43fb-82cf-7ed30f4bd9f4@TLS.zeoaeriedo-saioesrio.ir:2000/?type=grpc&serviceName=/@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray&authority=&security=none#%40vpn_fortuna
@@ -240,7 +238,6 @@ vless://982b57eb-8f57-49ea-a087-42b90dddb64b@157.180.94.33:8880?type=grpc&servic
 vless://996814bf-f6a1-4d92-aba6-b484d3964b8d@91.107.225.232:2083?mode=gun&security=none&encryption=none&type=grpc&serviceName=@Moft_Vpn@Moft_Vpn@Moft_Vpn#%40vpn_fortuna
 vless://9bf13589-d1af-4c8f-b088-192c657b5262@37.202.236.164:42370?security=none&type=grpc&serviceName=@vpn_land_official@vpn_land_official@vpn_land_official#%40vpn_fortuna
 vless://9bf13589-d1af-4c8f-b088-192c657b5262@land.mobicall.ir:42370?mode=gun&security=none&encryption=none&type=grpc&serviceName=@vpn_land_official@vpn_land_official@vpn_land_official#%40vpn_fortuna
-vless://9f0933c2-0e54-4000-8a40-06213b5d8e26@213.182.201.91:3090?type=grpc&mode=multi&serviceName=vless#%40vpn_fortuna
 vless://Parsashonam-89@188.114.96.3:8080?type=grpc&encryption=none&flow=&serviceName=Telegram#%40vpn_fortuna
 vless://Parsashonam-Bot-37@104.17.147.22:8080?type=grpc&encryption=none&flow=#%40vpn_fortuna
 vless://Parsashonam-Bot-37@104.17.147.22:8080/?type=grpc&encryption=none&flow=#%40vpn_fortuna
@@ -255,13 +252,11 @@ vless://ae49746e-6458-53c7-afc0-fc12d0cc8510@[0:0:0:0:0:ffff:5fa4:2e27]:2052?sec
 vless://afbbb4f0-1aec-4b5c-a3af-766018ca3ab4@95.164.10.107:2052?mode=gun&security=none&encryption=none&authority=dk3.vless.site&type=grpc&serviceName=vless-grpc&sni=dk3.vless.site#%40vpn_fortuna
 vless://b22663cb-4b84-5ce8-b3f2-4edee9cb8145@5.252.23.173:80?mode=gun&security=none&encryption=none&type=grpc&serviceName=vless-grpc#%40vpn_fortuna
 vless://b4090350-b91f-4920-b5c0-c3ffd2798534@176.114.86.222:8081?encryption=none&security=none&type=grpc&mode=gun&authority=&serviceName=#%40vpn_fortuna
-vless://b72e775d-17aa-48e0-95e2-e4c4fff78486@213.182.201.86:3090?type=grpc&mode=multi&serviceName=vless#%40vpn_fortuna
 vless://b834ec4d-c317-46ca-807e-e7742d4643d7@TLS.zeoaeriedo-saioesrio.ir:2000/?type=grpc&serviceName=/@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray-------@TLS_v2ray&authority=&security=none#%40vpn_fortuna
 vless://bbd3270a-0349-4449-8e3f-e795f2c8c54b@157.180.94.33:8880?type=grpc&serviceName=@cephalon_ai_bot&authority=@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala----@cephalon_ala&security=none#%40vpn_fortuna
 vless://be2c444d-74a1-407c-a88c-cba06f9a58dc@153.76.185.96:3090?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=none&type=grpc&fm=AhmadV2ray&mode=multi&encryption=none&serviceName=vless#%40vpn_fortuna
 vless://c2abfbd5-3fe3-43fe-a8dd-a1b51c8dedb2@116.202.108.2:4444?security=none&type=grpc#%40vpn_fortuna
 vless://c2abfbd5-3fe3-43fe-a8dd-a1b51c8dedb2@home.acangame.site:4444?mode=gun&security=none&encryption=none&authority=&type=grpc&serviceName=#%40vpn_fortuna
-vless://c47c54cf-3ccf-4ccf-8a97-acb2c7ead9d8@185.73.115.82:8880?type=grpc&encryption=mlkem768x25519plus.xorpub.0rtt.suuphrr-fzhf7fr5oonj63wkxjq9t5gd9uwehudt7bdexogvywiyaesrcej6ynjaadeg2zhkxiwsvmvbklufy_io9gqbvteviqko8ykzzoeza_k1dxzbwcsyzmp4g6fnb0mfcubjpao34xewnowjvafjjqxpgfs-0poijidutynlcba4itfzysjxvxow61ceemrqkmj9pauvs1mq32e9aza7x6u3oev-ahitoyn9_gmxypodi5ejbiu5vtwhgdwsitcgneflhfriloobppoqfefjchuxbhfd7jchq9wuwrs-byxjy6kwrvsoftpuzdjf-czudosggdnrxqtesrk6rfqbzao2wyfbtzfhwrh4hzjnibjwqiixtfrmynt05emnlnplugcierr9dpdjdvickcpuloy2wnqizaebedkn9chun-gfgskgnfwgopnwohxwpkdzkvfrolktansmbilq4nuqg2ha5cvbtzkwtoailznr05ex11myzcmb_adhrttbjrg3_xuac_dllihaethjexkgyvvs1pd3trvlnecl7qtg3ckwtgwihwsollvagjfnxzrcrbtg00xevhgkhmeb1-za3qk_fnuyitxng5tcffbaxuyiurujzlnhzomgz9y0oetlrvacqyoz6yyvqeuheasitxkrv0djkteyoigwfvtmsvtuh8wrpyuzngouhdq_pvtc7zbinldzu7nkjxr7qajzh6phq4h-35vmu3q60buzdxct10cev2ykjjzpucjpycyo9sczw8antcz0p7ygjfigetg8gbo3e1wmlliqkqacl9yduvua1wrktlczwmkorjq3xzauslhybqodgaynale4xnsmdcwrzqsefswi5xg0ouxpkord8hczebqxh2hyepaxx6rw8ysjvwi-irstp7mfyjnz_yz8vvtjdqxaawhfd1mmrwvs95ureusuwom5-np4gfwhupgb0glbtsi8-zi2rliddua_wwrfzhdexktacpaemukzbnw9zab-vbwbupv47ymsn0shcapsbfrhdsslq3xk1xz4p_rulcsblijttjvbdddvlccs8xi4dsbb-dutehkqpecb_cfnefwvssuyndraxrw4esq2_gjq3fewqmd9yedhc1wwqkgjg8aumcuftsgc-clhscq3unlszlnpeave2jipqqgxekrkwzpyhtuiflrngxgmupmnrlzkhcf-3spuqlctq0ctapziukfjwcwqogguvjsj0hg9ipgp2etcynaaxuwbvqidfpqlfcqdo1acbvcc6dkmrsokqvqy5mz5v4quwsabqwx08xyqkqy8y0pnubrc7ro_-qvmlowucic1p7ma31xxf0y1gwcltgllxdaerrc5pdfrx9rpjspgysh9hodhmlschoakoyarnrhegrpf4dci_whwfyvua8b5vtjhphki3kisvyykqnwh2stocxbvqope06vvdkvk3ckuxmjdfqylmudavueypzkj24bfr2hvexqqsnavdhowvnwnyivno6wpwlseki5v2ztybmslxyyfsncnqmtpq9xpygyigp6wqaqvgfo&serviceName=gg.sinostea.ir#%40vpn_fortuna
 vless://c4f23000-5e36-414e-d5cc-07cc6aa5b898@49.13.48.213:2053?mode=gun&security=none&encryption=none&type=grpc&serviceName=@antifilterch#%40vpn_fortuna
 vless://c5468915-f60c-4134-b4d3-eb24501d7c65@sonau.yaremonta.loc.cc:8443?security=&encryption=none&type=grpc&serviceName=vless-grpc#%40vpn_fortuna
 vless://c6117371-7a24-4621-bac0-f70fa266b061@31.57.185.253:55932?authority=&encryption=none&security=none&serviceName=&type=grpc#%40vpn_fortuna
@@ -319,7 +314,6 @@ vless://e0448dfd-7bf4-4e1c-a5cc-4d0f8b6c5899@1.gpairnetwork369.ir:420?mode=gun&s
 vless://e0448dfd-7bf4-4e1c-a5cc-4d0f8b6c5899@188.245.69.193:420?security=none&type=grpc#%40vpn_fortuna
 vless://e0c397c6-9aa0-48f8-aa9a-6fcab7d7b1e2@37.27.221.171:443?mode=gun&security=none&encryption=none&authority=&type=grpc&serviceName=yas.mhgy.75656.iryg.ir#%40vpn_fortuna
 vless://e0c397c6-9aa0-48f8-aa9a-6fcab7d7b1e2@37.27.221.171:443?security=none&type=grpc&serviceName=yas.mhgy.75656.iryg.ir#%40vpn_fortuna
-vless://e1c39d6d-eb1a-4bda-8b50-a3f87a5f2a22@nl-next.mediastvor.cc:443?encryption=none&type=grpc&mode=gun&serviceName=3e99d50d5740985d&authority=nl-next.mediastvor.cc&fm={#%40vpn_fortuna
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.123:8880?mode=gun&security=none&encryption=none&authority=%2F%3FJOIN---PLANB_PROXY&type=grpc#%40vpn_fortuna
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.189:8880?mode=gun&security=none&encryption=none&type=grpc#%40vpn_fortuna
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.223:8880?mode=gun&security=none&encryption=none&type=grpc#%40vpn_fortuna
