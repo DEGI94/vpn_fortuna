@@ -1,7 +1,11 @@
+trojan://rYuChHcwQZskq9E0zdoR@104.152.48.205:443/?type=tcp&security=tls&sni=vpn5.rnmcnm.com#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20c0f2ff385602a103
+trojan://rYuChHcwQZskq9E0zdoR@119.195.0.158:35342/?type=tcp&security=tls&sni=vpn5.rnmcnm.com#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20bc18d9994131beef
+trojan://rYuChHcwQZskq9E0zdoR@193.180.209.21:443/?type=tcp&security=tls&sni=vpn5.rnmcnm.com#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2032da24eb1433aade
+trojan://rYuChHcwQZskq9E0zdoR@2.56.204.246:443/?type=tcp&security=tls&sni=vpn5.rnmcnm.com#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20e666c78ff21eeb57
+trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?allowInsecure=1&sni=patch.8ipgames.net#%40vpn_fortuna%20%7C%20TROJAN%20%7C%203de5c0b28855105e
 trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?type=tcp&security=tls&sni=patch.8ipgames.net&fp=chrome&alpn=h2,http/1.1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%208733dfee6e4d98ed
 trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?type=tcp&security=tls&sni=patch.8ipgames.net&fp=safari&alpn=h2%2Chttp/1.1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%209a066560f6984413
 trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?security=tls&sni=patch.8ipgames.net#%40vpn_fortuna%20%7C%20TROJAN%20%7C%201febe4e112ffa081
-trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?sni=patch.8ipgames.net&type=tcp#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20fa960966239044c7
 trojan://s42&umY(K5n*csP4@104.21.112.1:8443/?type=ws&host=joinmahdiserver-eeu.pages.dev&path=%2FtrOagy9SuM2cDpqUqO%3Fed%3D2560&security=tls&sni=JOInMAHDiseRVer-EEu.pAGEs.dEv#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2029dc3c9f71365072
 trojan://s42&umY(K5n*csP4@104.21.48.1:8443/?type=tcp&security=tls&sni=JOInMAHDiseRVer-EEu.pAGEs.dEv#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20ed65453a94fb6a21
 trojan://s42&umY(K5n*csP4@104.21.64.1:8443/?type=tcp&security=tls&sni=JOInMAHDiseRVer-EEu.pAGEs.dEv#%40vpn_fortuna%20%7C%20TROJAN%20%7C%208f9efe21fa333be1
@@ -156,8 +160,8 @@ trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&type=tcp&security=t
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&insecure=1&allowInsecure=1&type=tcp&headerType=none#%40vpn_fortuna%20%7C%20TROJAN%20%7C%203c6a4f94e762c44a
 trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&sni=ul-singapore1.09vpn.com&type=tcp#%40vpn_fortuna%20%7C%20TROJAN%20%7C%206a98549fa98b08e1
 trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&type=tcp#%40vpn_fortuna%20%7C%20TROJAN%20%7C%2043d7f552eeb12f88
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp&headerType=none&path=/#%40vpn_fortuna%20%7C%20TROJAN%20%7C%200bb051d3202616c0
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20f1d28372505ba873
-trojan://sshs8_6481354771@86.38.247.109:2087?sni=ul-singapore1.09vpn.com&type=tcp&fp=chrome#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20f466a68dc4649233
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20d8a7f0783d0dbef8
 trojan://sshs8_6481354771@86.38.247.109:2087?sni=ul-singapore1.09vpn.com&type=tcp#%40vpn_fortuna%20%7C%20TROJAN%20%7C%201f9a2a8458ddb50a
 trojan://strong-secret-pass-777@2.56.172.83:4443/?type=tcp&security=tls&allowInsecure=1&fp=chrome#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20f8f3fa87893d3a09
@@ -494,7 +498,3 @@ trojan://telegram-id-privatevpns@35.181.148.108:22222?security=tls&alpn=http/1.1
 trojan://telegram-id-privatevpns@35.181.148.108:22222?security=tls&sni=trojan.burgerip.co.uk&type=tcp&alpn=http/1.1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20809af521c7c07e95
 trojan://telegram-id-privatevpns@35.181.148.108:22222?sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20f938b966fd41bc89
 trojan://telegram-id-privatevpns@35.181.181.24:22222/?type=tcp&security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20efb0ac8ca9e8cdd5
-trojan://telegram-id-privatevpns@35.181.221.89:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20c168766c3212dabc
-trojan://telegram-id-privatevpns@35.181.221.89:22222?security=tls&sni=trojan.burgerip.co.uk&type=tcp&alpn=http/1.1#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20f88e31fc38f76bf2
-trojan://telegram-id-privatevpns@35.181.222.101:22222?security=tls&sni=trj.rollingnext.co.uk&type=tcp#%40vpn_fortuna%20%7C%20TROJAN%20%7C%205c2c52849e9a9f11
-trojan://telegram-id-privatevpns@35.181.39.124:22222?security=tls&alpn=http/1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%40vpn_fortuna%20%7C%20TROJAN%20%7C%20b647760b848cc15b
