@@ -60,6 +60,7 @@ vless://002accb526534fcab24a72b0ea1cff59@176.125.240.166:443/?type=tcp&encryptio
 vless://00301b65f84df8f7e7e5e7735bcd53d2@69.46.46.71:443?path=/ws/00301b65f84df8f7e7e5e7735bcd53d2&security=tls&alpn=http/1.1&encryption=none&host=net-a3a68d-9dc8b8-production.up.railway.app&fp=chrome&type=ws&sni=net-a3a68d-9dc8b8-production.up.railway.app#%40vpn_fortuna
 vless://003be168-dcbe-4039-84c3-4af09cf9935e@107.148.153.199:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&sid=c0056ef5&sni=v1-dy.ixigua.com#%40vpn_fortuna
 vless://003be168-dcbe-4039-84c3-4af09cf9935e@107.148.153.199:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&sid=c0056ef5&sni=v1-dy.ixigua.com#%40vpn_fortuna
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@46.202.82.139:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=v1-dy.ixigua.com&pbk=CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM&sid=c9aeca4f&fp=safari#%40vpn_fortuna
 vless://003be168-dcbe-4039-84c3-4af09cf9935e@66.132.239.9:1443?security=reality&type=tcp&packetEncoding=xudp&sni=v1-dy.ixigua.com&fp=firefox&flow=xtls-rprx-vision&sid=c0056ef5&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4#%40vpn_fortuna
 vless://003be168-dcbe-4039-84c3-4af09cf9935e@66.132.239.9:1443?flow=xtls-rprx-vision&fp=firefox&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&security=reality&sid=c0056ef5&sni=v1-dy.ixigua.com&type=tcp#%40vpn_fortuna
 vless://003f7c83-f797-4a39-904c-2dcb750a3f93@v.toe.dpdns.org:443?&security=tls&sni=pw.toc.dpdns.org&type=ws&headerType=none&host=pw.toc.dpdns.org&path=%2Fvplaetshs#%40vpn_fortuna
@@ -97,4 +98,3 @@ vless://0058c215-ab1e-400c-a403-b5b2fda7e846@178.104.29.84:2096/?type=grpc&encry
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@178.105.239.144:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@199.232.197.131:80?&security=tls&sni=max-gb1.global.ssl.fastly.net&type=ws&headerType=none&host=max-gb1.global.ssl.fastly.net&path=%2F#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@46.225.239.50:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
-vless://0058c215-ab1e-400c-a403-b5b2fda7e846@fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop:2095/?type=tcp&encryption=none&sni=www.speedtest.net&fp=chrome&security=reality&pbk=9nvQaypTgq2UZ_9wSUctYxStDRWNJqe3o9evmKc5UBE&sid=bc348c28dbc7b9f5#%40vpn_fortuna
