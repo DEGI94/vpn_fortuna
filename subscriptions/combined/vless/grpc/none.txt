@@ -266,7 +266,6 @@ vless://c2abfbd5-3fe3-43fe-a8dd-a1b51c8dedb2@116.202.108.2:4444?security=none&ty
 vless://c2abfbd5-3fe3-43fe-a8dd-a1b51c8dedb2@home.acangame.site:4444?mode=gun&security=none&encryption=none&authority=&type=grpc&serviceName=#%40vpn_fortuna
 vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?mode=gun&security=none&encryption=none&authority=&type=grpc&serviceName=service-c0a9d9d7eb6d#%40vpn_fortuna
 vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?security=none&fp=&type=grpc&serviceName=service-c0a9d9d7eb6d&packetEncoding=xudp&encryption=none#%40vpn_fortuna
-vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?security=none&type=grpc&mode=gun&serviceName=service-c0a9d9d7eb6d&packetEncoding=xudp#%40vpn_fortuna
 vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?security=none&serviceName=service-c0a9d9d7eb6d&type=grpc#%40vpn_fortuna
 vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?type=grpc&serviceName=service-c0a9d9d7eb6d#%40vpn_fortuna
 vless://c4f23000-5e36-414e-d5cc-07cc6aa5b898@49.13.48.213:2053?mode=gun&security=none&encryption=none&type=grpc&serviceName=@antifilterch#%40vpn_fortuna
@@ -327,6 +326,7 @@ vless://e0c397c6-9aa0-48f8-aa9a-6fcab7d7b1e2@37.27.221.171:443?mode=gun&security
 vless://e0c397c6-9aa0-48f8-aa9a-6fcab7d7b1e2@37.27.221.171:443?security=none&type=grpc&serviceName=yas.mhgy.75656.iryg.ir#%40vpn_fortuna
 vless://e3a869b9-b2cd-4070-a209-0e7ada53de9c@160.21.150.180:2083?security=none&fp=&type=grpc&serviceName=service-26a089e89452&packetEncoding=xudp&encryption=none#%40vpn_fortuna
 vless://e3a869b9-b2cd-4070-a209-0e7ada53de9c@160.21.150.180:2083?encryption=none&type=grpc&serviceName=service-26a089e89452&packetEncoding=xudp#%40vpn_fortuna
+vless://e3a869b9-b2cd-4070-a209-0e7ada53de9c@160.21.150.180:2083?security=none&serviceName=service-26a089e89452&type=grpc#%40vpn_fortuna
 vless://e3a869b9-b2cd-4070-a209-0e7ada53de9c@160.21.150.180:2083?type=grpc&serviceName=service-26a089e89452#%40vpn_fortuna
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.123:8880?mode=gun&security=none&encryption=none&authority=%2F%3FJOIN---PLANB_PROXY&type=grpc#%40vpn_fortuna
 vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.189:8880?mode=gun&security=none&encryption=none&type=grpc#%40vpn_fortuna
