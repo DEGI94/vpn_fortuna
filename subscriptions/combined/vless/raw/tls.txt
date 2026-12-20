@@ -14,7 +14,6 @@ vless://30e52776-55ac-3cb4-8d36-e2910f07e2c3@s1243.sspcccdn.xyz:10829?encryption
 vless://361d17b2-cafc-4cd8-996c-347f34bc159f@95.163.213.255:443?encryption=none&fp=chrome&security=tls&sni=ch.cdn.mynetcloud.online&type=raw#%40vpn_fortuna
 vless://361d17b2-cafc-4cd8-996c-347f34bc159f@95.163.213.255:443?encryption=none&security=tls&sni=fi.cdn.mynetcloud.online&type=raw&fp=chrome#%40vpn_fortuna
 vless://3d1824c0-5956-93a7-8f1f-cb1c8cb59821@static.237.152.62.46.clients.your-server.de:8009?encryption=none&type=raw&headerType=none&security=tls&alpn=h2%2Chttp%2F1.1&fp=chrome&sni=hy.cksurge.ir#%40vpn_fortuna
-vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@216.167.115.108:443?security=tls&sni=tt.hysenvedio.top&type=raw#%40vpn_fortuna
 vless://439628ee-ef8e-4a3e-ba0f-091b7376dcb8@googol.wookshop.ir:17915?type=raw&security=tls&encryption=none&sni=googol.wookshop.ir&fp=chrome&headerType=none#%40vpn_fortuna
 vless://439628ee-ef8e-4a3e-ba0f-091b7376dcb8@googol.wookshop.ir:17915?security=tls&type=raw&sni=googol.wookshop.ir&fp=chrome&encryption=none#%40vpn_fortuna
 vless://51a1fd52-fd88-4905-a976-35e44be28e4b@pl.flen-vpn.xyz:8443?encryption=none&type=raw&headerType=none&security=tls&sni=pl.flen-vpn.xyz#%40vpn_fortuna
@@ -42,6 +41,7 @@ vless://d6191293-d0fc-4f2b-8d89-4b94002e80e7@37.221.92.230:443?security=tls&type
 vless://d6191293-d0fc-4f2b-8d89-4b94002e80e7@37.221.92.230:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=jivacu.friends-connected.com&type=raw#%40vpn_fortuna
 vless://d6191293-d0fc-4f2b-8d89-4b94002e80e7@37.221.92.230:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=jivacu.friends-connected.com#%40vpn_fortuna
 vless://e6d8d743-a9bc-48c9-be99-8f3cc94d16e1@ako.pagate.top:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=ako.pagate.top&fp=chrome#%40vpn_fortuna
+vless://eb6489b2-9c1b-48dd-8515-e2c0045d9cc4@grs1.soundmusic77.ir:443?type=raw&security=tls&fp=chrome&sni=e38e97b9098346be.soundmusic77.ir#%40vpn_fortuna
 vless://f2b180b3-8486-4f60-8a97-fcfb675909e7@167.233.183.188:443?security=tls&type=raw&alpn=h2%2Chttp%2F1.1&sni=static.108.112.28.2.clients.your-server.de&fp=chrome&encryption=none#%40vpn_fortuna
 vless://f67d9437-734e-5703-b5b3-f6c2c91d0063@irvn1-de.pingyab.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=irvn1-de.pingyab.ir#%40vpn_fortuna
 vless://nasnet@57.129.64.102:443/?type=raw&encryption=none&flow=xtls-rprx-vision&security=tls&sni=nasnet-5712964102-direct.sharghdaily.co&alpn=h2%2Chttp%2F1.1&fp=randomized#%40vpn_fortuna
