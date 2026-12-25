@@ -1,6 +1,12 @@
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&sni=promo.betust.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20c39abb35cefdefdd
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%208ae75ce35b9a6f08
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?security=tls&sni=promo.betust.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20f83b211caa79fb79
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=127.0.0.1&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2004b1613902eb58a3
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%200c1e4ccd688fc5ea
+hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1&sni=127.0.0.1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20db2c5ee2b3d1f1b4
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?security=tls#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2068adc0326b18e1fd
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20710a992ce869919d
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2082118b4f12cac169
+hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2082118b4f12cac169
 hy2://d5537dd05904b6a6@173.199.70.234:443?insecure=1&obfs=salamander&obfs-password=d2b91736#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20d632fba1121ab312
 hysteria2://d5905353-0efe-47a0-90e8-276991af4c87@ae.1010520.xyz:1001?security=tls&insecure=1&sni=ae.1010520.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2070384d11449b9ab6
 hysteria2://d5e2df6a-c586-4395-ad29-6c7ccb80cb49@144.31.174.180:8443?sni=speedtestmark.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20f12b81cfc5be4cfb
@@ -32,7 +38,6 @@ hy2://db644dbb-6d39-4039-b2a3-8334616a0ccb@46.29.161.159:1200?obfs=salamander&ob
 hy2://db644dbb-6d39-4039-b2a3-8334616a0ccb@46.29.161.224:1200?obfs=salamander&obfs-password=NDhhNmY5YTY0MGYzOTgxYQ%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20376dae25d7ae1f53
 hy2://db644dbb-6d39-4039-b2a3-8334616a0ccb@5.39.252.182:3898?obfs=salamander&obfs-password=M2UyNTc5OWUwYjkyM2Q2OQ%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2056040f2f62fbf6c8
 hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2038b1aedea1668c07
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz%2csg&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%201005b75fbfe749d7
 hy2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?insecure=1&sni=zaobasg.890718.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%208c976bebe2ae8041
 hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20f83b5e2563a2dfe2
 hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435?sni=zaobasg.890718.xyz&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20cc3a9fa66152ec70
@@ -135,13 +140,11 @@ hy2://dongtaiwang.com@62.210.103.0:22483?insecure=1#%40vpn_fortuna%20%7C%20HYSTE
 hy2://dongtaiwang.com@62.210.103.0:22483/?insecure=1&sni=www.bing.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20090bc59995bcafa2
 hysteria2://dongtaiwang.com@62.210.124.146:22000?sni=www.microsoft.com&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20910447da18bec89a
 hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2049d9d706504095e7
-hysteria2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20899dc9e636586740
+hy2://dongtaiwang.com@62.210.124.146:22000/?insecure=1&sni=www.microsoft.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20899dc9e636586740
 hy2://dongtaiwang.com@64.110.25.11:33337?insecure=1&sni=www.bing.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2015500ee3657909e8
 hy2://dongtaiwang.com@74.63.233.74:33445?insecure=1&sni=vkvd127.mycdn.me#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%208a5e5d03a6a3a16f
 hy2://dongtaiwang.com@74.63.233.74:33445?insecure=1&sni=wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2084896b0f588ac009
 hy2://dongtaiwang.com@74.63.233.74:33445?insecure=1&sni=www.bing.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20df18027b9e1291f0
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::10]:22000/?insecure=1&sni=www.microsoft.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20aafa4dc1854f71c5
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000/?insecure=1&sni=www.microsoft.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20b5ad00a610087046
 hysteria2://dongtaiwang.com@hy2.561891.xyz:44356?security=tls&insecure=0&sni=hy2.561891.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20e1d2eb664cbaa725
 hysteria2://dongtaiwang.com@hy2.561891.xyz:44356?insecure=0&sni=hy2.561891.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20605346d4d7c86687
 hysteria2://dongtaiwang.com@hy2.561891.xyz:44356?sni=hy2.561891.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2091431b06309dc51e
@@ -190,7 +193,6 @@ hy2://e48e92a9-7168-427b-9e16-4eb7d98229c1@212.192.15.239:1327?obfs=salamander&o
 hy2://e48e92a9-7168-427b-9e16-4eb7d98229c1@46.29.161.15:2453?obfs=salamander&obfs-password=NWFiMGE5MDNlNmI5YWY1MA%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20f006a647fc300fe2
 hy2://e48e92a9-7168-427b-9e16-4eb7d98229c1@46.29.161.159:1200?obfs=salamander&obfs-password=NDhhNmY5YTY0MGYzOTgxYQ%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20511e8bf9272af06a
 hy2://e48e92a9-7168-427b-9e16-4eb7d98229c1@5.39.252.182:3898?obfs=salamander&obfs-password=M2UyNTc5OWUwYjkyM2Q2OQ%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2026d9c548cae53fe5
-hysteria2://e4c07749-a17b-4518-8b88-0fa6c387279c@103.3.63.156:20000?insecure=1&sni=www.bing.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2067fcdb7b60ded098
 hy2://e4e7866d-920b-4a53-a8e2-6ae9b2a42fc2@89.167.25.28:11004/?sni=fi-node.farnet.top#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20f1cc4d17252a1e27
 hy2://e5fc76f4-8dd6-45ea-b3ec-b7bf25678b01@176.32.33.124:2453?obfs=salamander&obfs-password=NWFiMGE5MDNlNmI5YWY1MA%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2093f5cf1c31b76037
 hy2://e5fc76f4-8dd6-45ea-b3ec-b7bf25678b01@176.32.33.158:1200?obfs=salamander&obfs-password=NDhhNmY5YTY0MGYzOTgxYQ%3D%3D&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20e132275fc37e6cb5
@@ -354,7 +356,6 @@ hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@spainspeedboostjbl88.qcloud.sur
 hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@sweedenqfds777.qcloud.surf:21223?security=tls&sni=sweedenqfds777.qcloud.surf&alpn=h3&insecure=0#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2023e9d50521d48eae
 hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%204402f478259c8221
 hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@sweedenqfds777.qcloud.surf:21223#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20c688dffbeddff8b7
-hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=138.2.73.238&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20243ca8b80f8e40c7
 hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=off&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%201bd5cccacde34f65
 hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&security=tls&sni=off#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20619afb107d76e9e2
 hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=138.2.73.238#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2036b8f9334305eb16
@@ -400,9 +401,9 @@ hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1&sni=of
 hy2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%202bbc6b14c7677539
 hysteria2://few4139098219@172.172.36.217:7863?security=tls&insecure=1&sni=bing.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20330d4571daf4c809
 hy2://ff006ffb-ad09-4d79-8c27-91dcd9123d8b@151.249.104.35:34623?insecure=1&sni=digitalocean.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%203f599afccc8c00f9
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f&allow_insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20c3699420698813c8
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%203b671d25e8ba6951
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20dcb0d2c0164ecd69
+hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=1&sni=app.streamru30.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20df222fe9039206b8
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20cea54866829552ac
 hy2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%206a97a7c6b8b96d6e
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20ee2edb83a64676c3
@@ -429,7 +430,7 @@ hy2://fokaS4id3bretay-7rit@[2a05:f480:1400:2ddc:5400:4ff:fec6:11a]:443/?insecure
 hy2://fokaS4id3bretay-7rit@hys8.freelines.net:443/?insecure=1&sni=google.com&obfs=salamander&obfs-password=fokaS4id3bretay-7rit#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20421f497c67ba5ed9
 hy2://freeasfree.f215b295e3c0bf6a@65.109.219.247:7443?obfs=salamander&obfs-password=f215b295e3c0bf6a&insecure=1&sni=zara.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20a2131e892e4d82bb
 hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru&path=%2f#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20149ea58fa7d5c69b
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2073ea9709c446c45b
+hy2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2073ea9709c446c45b
 hy2://gd25pjkHrU4VA2j53xcbdHEI2C97Sz1JVLtpKP1qVsVDIBGwrli1IMsC8aBj7XEDiIi4KF22WsNoDbIO1l1kylbnpMk6WWYVAqWX@147.45.233.149:443?obfs=salamander&obfs-password=vSgTdUGMVBecw7Pi1fLdpzBbKOCD0WyzzGKsy1HvUCJDZXLYm8b1yXAQvasZa9BYeEVhX81vtWKkf3xW&sni=debiantubelinux.space#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20d9d282c0c29ec83d
 hy2://gd25pjkHrU4VA2j53xcbdHEI2C97Sz1JVLtpKP1qVsVDIBGwrli1IMsC8aBj7XEDiIi4KF22WsNoDbIO1l1kylbnpMk6WWYVAqWX@147.45.233.149:443/?sni=debiantubelinux.space&obfs=salamander&obfs-password=vSgTdUGMVBecw7Pi1fLdpzBbKOCD0WyzzGKsy1HvUCJDZXLYm8b1yXAQvasZa9BYeEVhX81vtWKkf3xW#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20db8fe1031651ec1a
 hy2://gd25pjkHrU4VA2j53xcbdHEI2C97Sz1JVLtpKP1qVsVDIBGwrli1IMsC8aBj7XEDiIi4KF22WsNoDbIO1l1kylbnpMk6WWYVAqWX@147.45.233.149:443/you/%40%45%4C%69%56%32%52%41%59--%40%45%4C%69%56%32%52%41%59--%40%45%4C%69%56%32%52%41%59--%40%45%4C%69%56%32%52%41%59--%40%45%4C%69%56%32%52%41%59?sni=debiantubelinux.space&obfs=salamander&obfs-password=vSgTdUGMVBecw7Pi1fLdpzBbKOCD0WyzzGKsy1HvUCJDZXLYm8b1yXAQvasZa9BYeEVhX81vtWKkf3xW#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20ea74db6fc1550224
@@ -439,9 +440,9 @@ hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?allowInsecure=1&sni=css.rbxcd
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?security=tls&sni=css.rbxcdn.com&alpn=h3&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%205f2c2745fa1d640a
 hysteria2://gf1:gfhysteria2024@185.156.44.99:443?sni=vk.com&type=tcp&upmbps=10&downmbps=50#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20032357cba147f0b9
 hysteria2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=185.156.44.99#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20efb0ac34fc9fdd8f
+hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=css.rbxcdn.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2064b77f30899316bc
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20b02f6192a6a13a90
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=speedtest.tinkoff.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20b06b9c5bb9f44821
-hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=vk.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20d3e29cc32dd3090c
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=whatsapp.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%202e9f3516dd07e2f6
 hysteria2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=www.amazon.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%207dd4793a18a4d549
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20112afeda585546ba
@@ -450,7 +451,6 @@ hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=5.129.235.85#%40vpn_f
 hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=google.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2025910210b2c12566
 hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=speedtest.tinkoff.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2070d57346d4f9083f
 hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=t.me#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20492655c6ba3f87d1
-hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=vk.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%201765538c91bc5c9d
 hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=www.bing.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20ee642dddb4719a70
 hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20b34f814afec9572b
 hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20111462ede4835e74
@@ -484,10 +484,12 @@ hysteria2://https%3A%2F%2Fxship.best@starlink-ft.251313.xyz:443?insecure=1&sni=x
 hysteria2://hy-20261223062921-93768d54%3Ak5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM@94.183.151.245:1935?sni=hy2-nl2.tofreedom.ru&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20ae1c45b7c99330eb
 hysteria2://hy-20261223062921-93768d54:k5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM@94.183.151.245:1935?sni=hy2-nl2.tofreedom.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20564a9d366e6fee84
 hysteria2://hy-20261223062921-93768d54:k5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM@hy2-nl2.tofreedom.ru:1935?sni=hy2-nl2.tofreedom.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2014a2b30ed6e85604
+hysteria2://hy-20261223062921-93768d54%3Ak5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM@hy2-nl2.tofreedom.ru:1935/?sni=hy2-nl2.tofreedom.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%208749c18d9744eeb8
 hysteria2://hy-20261223062921-c0c0dfb3%3AKJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@94.183.182.167:1935?sni=hy2-us.tofreedom.ru&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20d12a4a2dba3f7dce
 hysteria2://hy-20261223062921-c0c0dfb3:KJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@94.183.182.167:1935?sni=hy2-us.tofreedom.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20cfecdcf378a2c8af
 hysteria2://hy-20261223062921-c0c0dfb3%3AKJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@hy2-us.tofreedom.ru:1935?sni=hy2-us.tofreedom.ru&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%202a4a6ed0148a6f8a
 hysteria2://hy-20261223062921-c0c0dfb3:KJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@hy2-us.tofreedom.ru:1935?sni=hy2-us.tofreedom.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20a64c4332a3f64f96
+hysteria2://hy-20261223062921-cb3154e2%3AdpMD1ILaQz8yfJrIZJKAadjRdeulnXDELGLSjkHIMRM@ildefrance2.tofreedom.ru:1935?sni=ildefrance2.tofreedom.ru&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20bf9616b7267c440a
 hysteria2://hy-20261223062921-cb3154e2:dpMD1ILaQz8yfJrIZJKAadjRdeulnXDELGLSjkHIMRM@ildefrance2.tofreedom.ru:1935?sni=ildefrance2.tofreedom.ru#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20ce3f92b725489b8f
 hysteria2://ilkbtuxd94xofam1@giftcard.gateway-stream.com:52001?fm=%257B%250A%2520%2520%2522udp%2522%2520:%2520%255B%250A%2520%2520%2520%2520%257B%250A%2520%2520%2520%2520%2520%2520%2522type%2522%2520:%2520%2522salamander%2522,%250A%2520%2520%2520%2520%2520%2520%2522settings%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2520%2520%2520%2520%2522password%2522%2520:%2520%2522fuw2k1ddrouwxr3u%2522%250A%2520%2520%2520%2520%2520%2520%257D%250A%2520%2520%2520%2520%257D%250A%2520%2520%255D,%250A%2520%2520%2522quicParams%2522%2520:%2520%257B%250A%2520%2520%2520%2520%2522congestion%2522%2520:%2520%2522brutal%2522%250A%2520%2520%257D%250A%257D&type=hysteria&security=tls&sni=giftcard.gateway-stream.com&alpn=h3#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%203224f973bca130fa
 hysteria2://ilkbtuxd94xofam1@giftcard.gateway-stream.com:52001?alpn=h3&fp=chrome&obfs=salamander&obfs-password=fuw2k1ddrouwxr3u&security=tls&sni=giftcard.gateway-stream.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20944f394b9387b84a
@@ -496,5 +498,3 @@ hysteria2://ilkbtuxd94xofam1@giftcard.gateway-stream.com:52067?fm=%257B%250A%252
 hy2://irvless:4d42728f-e25b-4fa9-ea20-0d12eca2e3f5@144.48.81.171:4380?obfs=salamander&obfs-password=irvless&sni=vmln53bkj6.bayworld.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%200b375db6966d2ddb
 hy2://irvless:4d42728f-e25b-4fa9-ea20-0d12eca2e3f5@144.48.81.171:4380/?sni=vmln53bkj6.bayworld.net&obfs=salamander&obfs-password=irvless#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2005515fd8843fc5a0
 hy2://irvless:4d42728f-e25b-4fa9-ea20-0d12eca2e3f5@181.215.32.174:4380?obfs=salamander&obfs-password=irvless&sni=vmln53bkj6.bayworld.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2074200596b83f613a
-hy2://irvless:4d42728f-e25b-4fa9-ea20-0d12eca2e3f5@181.215.32.174:4380/?sni=vmln53bkj6.bayworld.net&obfs=salamander&obfs-password=irvless#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20df09bc12748320b8
-hy2://irvless:4d42728f-e25b-4fa9-ea20-0d12eca2e3f5@185.164.163.21:4380?obfs=salamander&obfs-password=irvless&sni=vmln53bkj6.bayworld.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2025e551c7ce3ef954
