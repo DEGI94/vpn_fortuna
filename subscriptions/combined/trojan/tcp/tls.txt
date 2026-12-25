@@ -15,12 +15,11 @@ trojan://0000000@3.168.86.35:443/?type=tcp&security=tls&sni=www.lovelive-anime.j
 trojan://0010996f-3eab-4804-9b3a-3a889d6767fc@krhtybay.catcat321.com:20095?allowInsecure=1&sni=krhtybay.catcat321.com&type=tcp#%40vpn_fortuna
 trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn#%40vpn_fortuna
 trojan://01596265-168b-46a7-bcb7-25662c7a9546@188.114.98.0:443/?type=tcp&security=tls&sni=hdfy7c1.foriran2.eu.org&allowInsecure=1#%40vpn_fortuna
-trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com#%40vpn_fortuna
+trojan://0255972f1b5cc33c6f87fbc561085684@tyy129.magiclampcloud.com:59443?type=tcp#%40vpn_fortuna
 trojan://02926f9e-153a-42c8-8ecd-8fade7009ad1@144.22.250.122:443/?type=tcp&security=tls&sni=golinkwuxian.top#%40vpn_fortuna
 trojan://02bc16fa-86f3-4f12-8d83-132264bfd20d@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
 trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443?security=tls#%40vpn_fortuna
 trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443/?type=tcp&security=tls#%40vpn_fortuna
-trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?sni=www.biliimg.com&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://02e79dc6-40ed-41f6-b810-1c59980da3fe@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
 trojan://0311306e-56d4-4aa1-bde5-8cede7fcd3e4@138.124.30.8:443/?type=tcp&security=tls&sni=joss.gpj1.web.id#%40vpn_fortuna
 trojan://03e92910-34b1-4245-ac63-04a865f43cd5@104.21.84.242:443/?type=tcp&security=tls&sni=3ERt.4444916.XyZ#%40vpn_fortuna
@@ -57,7 +56,6 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.52:443?security=tls#%40vpn_f
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.169:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=api.discoverfreshgraduatejobsstartyourprofessionaljourney.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.171:443?security=tls&headerType=none&type=tcp&sni=cdn.discoverfreshgraduatejobsstartyourprofessionaljourney.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.214:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com#%40vpn_fortuna
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.214:443?security=tls&sni=courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com&type=tcp&headerType=none#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.237:443?security=tls&insecure=0&host=%2F%&headerType=none&type=tcp&allowInsecure=0&sni=cdn.explorecreativejobsandenhanceyourcareerportfolio.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.53:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.explorecreativejobsandenhanceyourcareerportfolio.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.67:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.explorecreativejobsandenhanceyourcareerportfolio.com#%40vpn_fortuna
@@ -100,6 +98,7 @@ trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.238.80.100:443?security=tls&insecu
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&sni=connectwithemployerstohireyouridealteam.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.163.182:443?sni=exploreeducationsectoropportunitiestodayandadvancecareers.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.121:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=www.unlockyourfuturefindyourperfectcareer.com#%40vpn_fortuna
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.121:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=www.unlockyourfuturefindyourperfectcareer.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.13:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=blog.unlockyourfuturefindyourperfectcareer.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.142:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=cdn.unlockyourfuturefindyourperfectcareer.com#%40vpn_fortuna
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.142:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=cdn.unlockyourfuturefindyourperfectcareer.com#%40vpn_fortuna
@@ -191,6 +190,7 @@ trojan://114514@168.138.176.18:443?security=tls&allowInsecure=1&type=tcp#%40vpn_
 trojan://114514@72.249.204.157:443/?type=tcp&security=tls&sni=tjaaa.hhllfly.kdns.fr#%40vpn_fortuna
 trojan://114ad614-fe6c-4422-b0af-be6161190d7a@104.21.61.154:443/?type=tcp&security=tls&sni=DDrt.191266.Xyz#%40vpn_fortuna
 trojan://114ad614-fe6c-4422-b0af-be6161190d7a@172.67.211.136:443/?type=tcp&security=tls&sni=DDrt.191266.Xyz#%40vpn_fortuna
+trojan://11559103-9993-4d00-b599-d6bcd8db2197@free-v7-09.elbrusway.online:443?security=tls&sni=free-v7-09.elbrusway.online#%40vpn_fortuna
 trojan://11dd4a95-fd4f-4f08-8def-e950aa2c1766@104.21.29.205:443/?type=tcp&security=tls&sni=4444444446.222560.xyz#%40vpn_fortuna
 trojan://123456@104.18.11.39:443?security=tls&sni=trojan-amp-id01.globalssh.xyz&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://123456@104.18.11.39:443/?type=tcp&security=tls&sni=trojan-amp-id01.globalssh.xyz&allowInsecure=1#%40vpn_fortuna
@@ -251,7 +251,7 @@ trojan://230012981ba34c12fec11deca0379005@54.46.30.217:3743?security=tls&sni=www
 trojan://230012981ba34c12fec11deca0379005@54.46.30.217:48738?security=tls&sni=www.nintendogames.net#%40vpn_fortuna
 trojan://230012981ba34c12fec11deca0379005@54.46.30.217:53012?security=tls&sni=www.nintendogames.net#%40vpn_fortuna
 trojan://23391d1e-3567-4555-9e40-de87569d74f6@213.202.216.14:443?security=tls&sni=downloadde.xn--mes358acgm99l.com&allowInsecure=1&type=tcp#%40vpn_fortuna
-trojan://23516889fd0914ecce15d80d60365c09@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%40vpn_fortuna
+trojan://23516889fd0914ecce15d80d60365c09@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&allowInsecure=1#%40vpn_fortuna
 trojan://242a3d8eee5e4ed1a6bfa4141d549a25@104.19.159.12:443/?type=tcp&security=tls&sni=jobscareertoday.com#%40vpn_fortuna
 trojan://242a3d8eee5e4ed1a6bfa4141d549a25@www.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0#%40vpn_fortuna
 trojan://243eab52-9ac1-405c-887c-eb112c0985b8@35.75.80.83:443?sni=hk03.trojanyyds.xyz&allowInsecure=0#%40vpn_fortuna
@@ -371,6 +371,7 @@ trojan://2b9f96246284482db6c8c64c562ac174@118.142.55.62:443?security=tls&allowIn
 trojan://2b9f96246284482db6c8c64c562ac174@202.64.1.234:443?security=tls&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://2bf3db70-359e-11ef-93fe-1239d0255272@fr1.test3.net:443/?type=tcp&security=tls&sni=namasha.com&allowInsecure=1#%40vpn_fortuna
 trojan://2c9c8720-b76c-4249-a4dc-612732d6a469@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
+trojan://2c9c8720-b76c-4249-a4dc-612732d6a469@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%40vpn_fortuna
 trojan://2cba4104747d49d18319e5ade1b93ab5@104.17.215.8:443/?type=tcp&security=tls&sni=jobscareertoday.com#%40vpn_fortuna
 trojan://2cba4104747d49d18319e5ade1b93ab5@198.41.220.18:443?security=tls&sni=avianrecruit.com&type=tcp&allowInsecure=1#%40vpn_fortuna
 trojan://2cba4104747d49d18319e5ade1b93ab5@198.41.220.18:443/?type=tcp&security=tls&sni=avianrecruit.com&allowInsecure=1#%40vpn_fortuna
@@ -659,6 +660,7 @@ trojan://3Ldo+,81m%5Bh)3Lb+@172.66.47.175:443/?type=tcp&security=tls&sni=azadNET
 trojan://3Ldo+,81m%5Bh)3Lb+@172.66.47.175:8443/?type=tcp&security=tls&sni=AZaDnet05.pAGEs.DEv#%40vpn_fortuna
 trojan://3Ldo+,81m%5Bh)3Lb+@188.114.97.2:2087/?type=tcp&security=tls&sni=AzADNet05.PaGES.deV#%40vpn_fortuna
 trojan://3SKD1faZz6EZq2WwkuMHCmhGFjFFQRLZ@130.78.31.166:2096?security=tls&sni=node-7412808bcf.hosttcp.fun&alpn=h2%2Chttp%2F1.1&fp=firefox#%40vpn_fortuna
+trojan://3SKD1faZz6EZq2WwkuMHCmhGFjFFQRLZ@91.196.33.137:2096?type=tcp&security=tls&sni=node-28f6fe4e99.hosttcp.fun&fp=chrome#%40vpn_fortuna
 trojan://3SKD1faZz6EZq2WwkuMHCmhGFjFFQRLZ@91.196.33.137:2096?security=tls&sni=node-28f6fe4e99.hosttcp.fun#%40vpn_fortuna
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http%2F1.1&headerType=none&fp=firefox&type=tcp&sni=fr.pipewer.com#%40vpn_fortuna
 trojan://3%5DsjM!r%7CL%3BQl@104.17.147.22:2096/?type=tcp&security=tls&sni=zS41t69imjIf5vZSXvLG4gvItC80mMX5.pAGEs.dev#%40vpn_fortuna
@@ -679,7 +681,6 @@ trojan://3d442d21-4351-49b3-ab82-1107ec28124e@it-full.privateip.net:443/?type=tc
 trojan://3d450416-477c-4bbe-b161-8c21da04b9e4@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
 trojan://3d558620-48a3-11f0-a79b-1239d0255272@103.253.24.216:443?security=tls&sni=sg3.6n6.net&allowInsecure=1&fp=chrome&type=tcp#%40vpn_fortuna
 trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
-trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%40vpn_fortuna
 trojan://3f23c1eb-ace4-49ec-a7f0-f591b006b95a@23.227.38.29:443/?type=tcp&security=tls&sni=jus2.jsjc.sbs&allowInsecure=1#%40vpn_fortuna
 trojan://3f23c1eb-ace4-49ec-a7f0-f591b006b95a@23.227.38.45:443?security=tls&sni=jus3.jsjc.sbs&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://3f23c1eb-ace4-49ec-a7f0-f591b006b95a@23.227.39.163:443/?type=tcp&security=tls&sni=jde1.jsjc.sbs&allowInsecure=1#%40vpn_fortuna
@@ -690,9 +691,9 @@ trojan://3febb05ea76a940f@60.249.3.125:3389/?type=tcp&security=tls#%40vpn_fortun
 trojan://3gLlCYBipVwr6Y5F@92.118.149.85:443?security=tls#%40vpn_fortuna
 trojan://4045e84e-5e3c-4f70-8ff5-c1097882a55a@172.66.47.100:443/?type=tcp&security=tls&sni=BPb-WOrKeR-paneL1-e4P.PAGES.DEV#%40vpn_fortuna
 trojan://407ecce0-dc85-465f-89f5-e520e9378baf@104.17.238.76:443/?type=tcp&security=tls&sni=ld.223350.xyz#%40vpn_fortuna
+trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-01.catcat321.com:20177?sni=sg.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-c2.catcat321.com:20022?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-c2.catcat321.com:20051?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
-trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-c2.catcat321.com:20072?sni=sg.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://40c89b10235c40321e7a3cef82b53a03@trs12.bolab.net:22?security=tls#%40vpn_fortuna
 trojan://40c89b10235c40321e7a3cef82b53a03@trs16.bolab.net:22?security=tls#%40vpn_fortuna
 trojan://40c89b10235c40321e7a3cef82b53a03@trs17.bolab.net:22?security=tls#%40vpn_fortuna
@@ -972,7 +973,6 @@ trojan://64a59181551b5773e390bd717a7b7c06@160.16.57.238:193/?type=tcp&security=t
 trojan://64a59181551b5773e390bd717a7b7c06@160.16.72.205:1281/?type=tcp&security=tls&sni=www.nintendogames.net#%40vpn_fortuna
 trojan://64a59181551b5773e390bd717a7b7c06@160.16.72.33:3423/?type=tcp&security=tls&sni=www.nintendogames.net#%40vpn_fortuna
 trojan://64b75894-2dce-489d-8ccf-bf32eb5c1225@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
-trojan://64b75894-2dce-489d-8ccf-bf32eb5c1225@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%40vpn_fortuna
 trojan://64ec9c307e484b45867d8678d4be2180@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%40vpn_fortuna
 trojan://6518a1cf-a234-462d-9551-e02f95cc13eb@95.164.116.35:443?security=tls&sni=tr1.thcvpn.ip-ddns.com&type=tcp#%40vpn_fortuna
 trojan://6518a1cf-a234-462d-9551-e02f95cc13eb@95.164.116.35:443/?type=tcp&security=tls&sni=tr1.thcvpn.ip-ddns.com#%40vpn_fortuna
@@ -1009,7 +1009,6 @@ trojan://69678f53-fe48-4d6f-8da1-61f90a6a1ed7@172.67.161.129:443/?type=tcp&secur
 trojan://6aWFNbrFDs@need.uno:443/?type=tcp&security=tls#%40vpn_fortuna
 trojan://6c0ed3fb-f0b0-5b53-a762-f8f8d832bdba@104.20.5.134:2083/?type=tcp&security=tls&sni=vfarid.xcdi.wOrKERS.DEV#%40vpn_fortuna
 trojan://6c7d536e-1ecf-448d-83c1-3044dd89ceac@5.182.39.57:443/?type=tcp&security=tls&sni=joss.gpj4.web.id#%40vpn_fortuna
-trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?sni=space.byu.id.yxls.eu.cc&peer=space.byu.id.yxls.eu.cc&security=tls#%40vpn_fortuna
 trojan://6d64570c-81d4-30fa-b2e2-dce73e1a2702@138.2.45.89:44301?security=tls&sni=osav101.jd0001.top#%40vpn_fortuna
 trojan://6d64570c-81d4-30fa-b2e2-dce73e1a2702@173.82.240.199:44301?security=tls&sni=lav002.jd0001.top#%40vpn_fortuna
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@120.241.226.94:3462?security=tls&sni=45.32.28.232&allowInsecure=1&fp=chrome&type=tcp#%40vpn_fortuna
@@ -1045,6 +1044,7 @@ trojan://72d8e820-7926-4ce3-a87c-b6969f425c79@103.235.46.40:443?security=tls&sni
 trojan://72d8e820-7926-4ce3-a87c-b6969f425c79@103.235.46.40:443/?type=tcp&security=tls&sni=www.baidu.com&allowInsecure=1&fp=chrome#%40vpn_fortuna
 trojan://73658d71-be45-4495-bc3e-e69d36ce73b5@103.234.53.23:50014?security=tls&sni=telewebion.com#%40vpn_fortuna
 trojan://736cd94d-7b94-3e44-8106-3419f64eaf09@60.250.152.209:3462/?type=tcp&security=tls&sni=a12.taipeicitygovernment.org.ua&allowInsecure=1#%40vpn_fortuna
+trojan://736cd94d-7b94-3e44-8106-3419f64eaf09@a12.taipeicitygovernment.org.ua:3462?security=tls#%40vpn_fortuna
 trojan://740628@136.175.177.136:8443?security=tls&sni=sj.cestbon.work&allowInsecure=1&fp=chrome&type=tcp#%40vpn_fortuna
 trojan://7418004a-0ecd-41c0-a062-42bf966d3fb2@cf.0sm.com:443/?type=tcp&security=tls&sni=vd.vmy2024.dpdns.org#%40vpn_fortuna
 trojan://745654@154.3.37.9:443?security=tls&sni=hk.cestbon.work&allowInsecure=1&fp=chrome&type=tcp#%40vpn_fortuna
@@ -1101,10 +1101,8 @@ trojan://7ac49a893e0bd10c@60.249.3.227:3389/?type=tcp&security=tls#%40vpn_fortun
 trojan://7ac49a893e0bd10c@60.249.3.228:3389?security=tls#%40vpn_fortuna
 trojan://7ac49a893e0bd10c@60.249.3.228:3389/?type=tcp&security=tls#%40vpn_fortuna
 trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-01.catcat321.com:20004?allowInsecure=1&sni=sclass-01.catcat321.com&type=tcp#%40vpn_fortuna
-trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-01.catcat321.com:20123?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
+trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-c2.catcat321.com:20022?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-c2.catcat321.com:20051?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
-trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-c2.catcat321.com:20109?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
-trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-c2.catcat321.com:20161?sni=sg.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-c2.catcat321.com:20201?allowInsecure=1&sni=sclass-c2.catcat321.com&type=tcp#%40vpn_fortuna
 trojan://7b01f853-1c72-47db-8f57-151d491b3bf9@132.145.82.200:20652?security=tls&sni=13-231-155-134.nhost.00cdn.com&type=tcp#%40vpn_fortuna
 trojan://7b01f853-1c72-47db-8f57-151d491b3bf9@64.110.68.224:21402?security=tls&sni=13-231-155-134.nhost.00cdn.com&type=tcp#%40vpn_fortuna
@@ -1231,6 +1229,7 @@ trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d1.catcat321.com:56168?security=tl
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d1.catcat321.com:56826?security=tls&sni=d.usj1.cat.bilibili.com#%40vpn_fortuna
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d1.catcat321.com:58868?security=tls&sni=d.usj1.cat.bilibili.com#%40vpn_fortuna
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20056?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
+trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d3.catcat321.com:20077?allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20003?allowInsecure=1&sni=krhtybay.catcat321.com&type=tcp#%40vpn_fortuna
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20096?allowInsecure=1&sni=krhtybay.catcat321.com&type=tcp#%40vpn_fortuna
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20113?allowInsecure=1&sni=krhtybay.catcat321.com&type=tcp#%40vpn_fortuna
@@ -1253,18 +1252,15 @@ trojan://80L0GT8FBWLLP39qdXJCtYRRqD1yG_ut@ru.federal-usa.com:8443?security=tls&a
 trojan://81d93f62-15a2-4994-adb9-0b5d906aac7e@138.2.114.255:443?security=tls&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://81d93f62-15a2-4994-adb9-0b5d906aac7e@138.2.114.255:443/?type=tcp&security=tls&allowInsecure=1#%40vpn_fortuna
 trojan://81d93f62-15a2-4994-adb9-0b5d906aac7e@60.72img.xyz:443/?type=tcp&security=tls#%40vpn_fortuna
-trojan://828b96278358962c945c18913e3ce5b7@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#%40vpn_fortuna
 trojan://82a1c880-a864-4966-9cdd-d606ef82a83b@sclass-01.catcat321.com:20177?sni=sg.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://82a1c880-a864-4966-9cdd-d606ef82a83b@sclass-c2.catcat321.com:20096?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://82a1c880-a864-4966-9cdd-d606ef82a83b@sclass-c2.catcat321.com:20162?allowInsecure=1&sni=sclass-c2.catcat321.com&type=tcp#%40vpn_fortuna
-trojan://83d0a320-0505-4f80-a238-7ceebfae8b8e@qlql-a.catcat321.com:20157?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://8437d6e8-8492-4ef2-8eb3-0e9ee281882f@172.66.41.28:443/?type=tcp&security=tls&sni=ush9pgjbr1t6mxmbwe.jjjiedian6j4tblb.com#%40vpn_fortuna
 trojan://8437d6e8-8492-4ef2-8eb3-0e9ee281882f@172.66.42.228:443/?type=tcp&security=tls&sni=ush9pgjbr1t6mxmbwe.jjjiedian6j4tblb.com#%40vpn_fortuna
 trojan://8437d6e8-8492-4ef2-8eb3-0e9ee281882f@172.66.43.41:443/?type=tcp&security=tls&sni=ush9pgjbr1t6mxmbwe.jjjiedian6j4tblb.com#%40vpn_fortuna
 trojan://8593e577-fcb1-482d-8f36-33ce460f6ed9@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
 trojan://85950277-f447-48f0-9ead-aaf6d5ff3cad@104.21.49.59:443/?type=tcp&security=tls&sni=fghklo5.890617.xyz#%40vpn_fortuna
 trojan://85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b@sclass-01.catcat321.com:20186?allowInsecure=1&sni=sclass-01.catcat321.com&type=tcp#%40vpn_fortuna
-trojan://85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b@sclass-01.catcat321.com:20208?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@185.44.76.188:443?security=tls#%40vpn_fortuna
 trojan://8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@185.44.76.188:443/?type=tcp&security=tls#%40vpn_fortuna
 trojan://87d1bfd4-574e-4c96-ad42-0426f27461ff@mfa.gov.ua:443/?type=tcp&security=tls#%40vpn_fortuna
@@ -1309,6 +1305,7 @@ trojan://89ce124f-42d1-4c90-b9d2-bde2861ae615@23.227.38.18:443?security=tls&sni=
 trojan://89ce124f-42d1-4c90-b9d2-bde2861ae615@23.227.38.18:443/?type=tcp&security=tls&sni=pjp2.pqjc.buzz&allowInsecure=1#%40vpn_fortuna
 trojan://89ce124f-42d1-4c90-b9d2-bde2861ae615@23.227.39.108:443?security=tls&sni=pus4.pqjc.buzz&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://89d81c5f-3d75-42f7-8a23-1be9ac89f3fb@149.56.132.41:80?allowInsecure=1&sni=ca1.trojanvh.xyz#%40vpn_fortuna
+trojan://89d81c5f-3d75-42f7-8a23-1be9ac89f3fb@149.56.132.41:80?security=tls&sni=ca1.trojanvh.xyz#%40vpn_fortuna
 trojan://89str_hbFiA4Re5VKxLYnDPgy@149.248.50.17:15349?security=tls&amp;host=telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray,telegram-@mainv2ray&amp;headerType=none&amp;type=tcp&amp;sni=ya.ru#%40vpn_fortuna
 trojan://8A613C3A-E24E-18C2-4B5E-CB104D83C88C@oss-cn-guangzhou.westdatacloud.xyz:20015?security=tls#%40vpn_fortuna
 trojan://8QOe)&jIP%5E%5Dl%7BP.1@172.66.44.182:443/?type=tcp&security=tls&sni=JoInMAHdisErVER-78D.PaGEs.DEV#%40vpn_fortuna
@@ -1579,10 +1576,13 @@ trojan://984e400bf5d541b7b0815913fe0c432a@108.61.177.251:443?security=tls&sni=yo
 trojan://984e400bf5d541b7b0815913fe0c432a@172.99.190.180:443?sni=bangladeshipatri.com&allowInsecure=0#%40vpn_fortuna
 trojan://984e400bf5d541b7b0815913fe0c432a@yournextcareerstep.online:443?security=tls&headerType=none&type=tcp#%40vpn_fortuna
 trojan://984e400bf5d541b7b0815913fe0c432a@yournextcareerstep.online:443?security=tls&type=tcp#%40vpn_fortuna
+trojan://98b419ef-83a2-4d1b-a23d-566b7f24477b@bbbnhj.131.pp.ua:443?security=tls#%40vpn_fortuna
+trojan://98b419ef-83a2-4d1b-a23d-566b7f24477b@bbbnnmj.131.pp.ua:443?security=tls#%40vpn_fortuna
+trojan://98b419ef-83a2-4d1b-a23d-566b7f24477b@nnnmjju.131.pp.ua:443?security=tls#%40vpn_fortuna
+trojan://98b419ef-83a2-4d1b-a23d-566b7f24477b@vvbgh.131.pp.ua:443?security=tls#%40vpn_fortuna
 trojan://9995cc0e-2e9d-4c80-8c81-4fdbb6322a3a@20.89.130.227:443?security=tls&sni=fscus.fscloud123456789.com&allowInsecure=1&fp=chrome&type=tcp#%40vpn_fortuna
 trojan://9995cc0e-2e9d-4c80-8c81-4fdbb6322a3a@20.89.130.227:443?security=tls&sni=fscus.fscloud123456789.com&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://9BbIGN.nF=gztO-iq7ETmxdJ@80.240.17.154:13448?security=tls&headerType=none&type=tcp&sni=ads.x5.ru#%40vpn_fortuna
-trojan://9a08e96f-d240-4464-aa11-9303fe9af3bf@152.175.12.244:55619?sni=www.biliimg.com&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://9a08e96f-d240-4464-aa11-9303fe9af3bf@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
 trojan://9a27800ca7b52ee0@103.172.116.113:3389?security=tls&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://9aa6b5ad-c0fc-47f4-a837-f72179d7b662@168.119.64.242:443?security=tls&allowInsecure=1&type=tcp#%40vpn_fortuna
@@ -1621,6 +1621,7 @@ trojan://AA885B42-133C-3828-FB69-E45105C06092@7d0a2gz0-7a0c.aws-agent.net:12102?
 trojan://AA885B42-133C-3828-FB69-E45105C06092@7d0a2gz0-7a0c.aws-agent.net:12103?security=tls&sni=m.ctrip.com#%40vpn_fortuna
 trojan://AA885B42-133C-3828-FB69-E45105C06092@7d0a2gz0-7a0c.aws-agent.net:12107?security=tls&sni=m.ctrip.com#%40vpn_fortuna
 trojan://AE62539071@13.39.249.40:443?security=tls#%40vpn_fortuna
+trojan://AE62539071@enough-basilisk.rooster465.autos:443?security=tls#%40vpn_fortuna
 trojan://AE62539071@wanted-marmoset.rooster465.autos:443?security=tls&amp;sni=wanted-marmoset.rooster465.autos&amp;path=%2f#%40vpn_fortuna
 trojan://AE62539071@wanted-marmoset.rooster465.autos:443?security=tls&sni=wanted-marmoset.rooster465.autos&path=/#%40vpn_fortuna
 trojan://Aimer@103.116.7.100:2087/?type=tcp&security=tls&sni=ngepx.ambercc.filegear-sg.me#%40vpn_fortuna
@@ -1879,7 +1880,6 @@ trojan://BxceQaOe@58.152.53.174:443/?type=tcp&security=tls&sni=t.me%252Fripaojie
 trojan://BxceQaOe@58.152.53.45:443/?type=tcp&security=tls&sni=t.me%25252Fripaojiedian#%40vpn_fortuna
 trojan://BxceQaOe@95.40.58.154:44265?allowInsecure=1&sni=t.me%2Fripaojiedian#%40vpn_fortuna
 trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2,http/1.1#%40vpn_fortuna
-trojan://CvjDQQ6X9jS8dRy00V7s8RbnxUqRB10K@153.52.142.5:8443?security=tls&sni=ada.yarhost.org&alpn=h2%2Chttp%2F1.1&fp=qq#%40vpn_fortuna
 trojan://DGVu0fnAmdPMx7F9Reo.s@217.170.194.222:13950?security=tls&headerType=none&type=tcp&sni=ads.x5.ru#%40vpn_fortuna
 trojan://Daily_Configs@104.17.91.181:2053/?type=tcp&security=tls#%40vpn_fortuna
 trojan://DdshthlezG@146.0.79.33:443/?type=tcp&security=tls&sni=us1.wxgqlfx.vip#%40vpn_fortuna
@@ -1890,7 +1890,7 @@ trojan://DdshthlezG@213.108.199.59:443/?type=tcp&security=tls&sni=us1.wxgqlfx.vi
 trojan://DdshthlezG@45.12.69.139:443/?type=tcp&security=tls&sni=us1.wxgqlfx.vip#%40vpn_fortuna
 trojan://DdshthlezG@93.113.171.95:443/?type=tcp&security=tls&sni=us1.wxgqlfx.vip#%40vpn_fortuna
 trojan://DdshthlezG@95.47.138.133:443/?type=tcp&security=tls&sni=us1.wxgqlfx.vip#%40vpn_fortuna
-trojan://DyxOlYWfEYVf@193.8.139.22:443?sni=sb24.ir&peer=sb24.ir&security=tls#%40vpn_fortuna
+trojan://DyxOlYWfEYVf@193.8.139.22:443?sni=sb24.ir&type=tcp#%40vpn_fortuna
 trojan://E3eC7axKyyplANFa63Z945qDDYnuO2SRlpIwC33SCB8DgS8zRYa0xTXOjAFceZ@154.17.17.65:443?security=tls&sni=bookmark.missionsec.io&type=tcp#%40vpn_fortuna
 trojan://EAFz5)Je%5EYJ04mCS@172.66.45.13:2053/?type=tcp&security=tls&sni=joInMAHDIserveR-53K.pAgES.Dev#%40vpn_fortuna
 trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@219.76.13.180:443?security=tls&sni=stutter.freetrade.link#%40vpn_fortuna
@@ -1899,7 +1899,7 @@ trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInse
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp#%40vpn_fortuna
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp#%40vpn_fortuna
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?allowInsecure=1&sni=www.microsoft.com&type=tcp#%40vpn_fortuna
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls#%40vpn_fortuna
 trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=kuame.missionsec.us#%40vpn_fortuna
@@ -1954,9 +1954,11 @@ trojan://Julius@193.106.248.196:443?security=tls&sni=miami.juliusnet.com#%40vpn_
 trojan://Julius@66.59.197.211:443?security=tls&headerType=none&type=tcp#%40vpn_fortuna
 trojan://Julius@66.59.197.211:443?security=tls&type=tcp#%40vpn_fortuna
 trojan://KLF0qOU0ZZGw5Tnu@121.78.213.3:443?security=tls&sni=swift.protocolbuffer.com#%40vpn_fortuna
+trojan://KV63147582@game-firefly.rooster465.autos:443?security=tls#%40vpn_fortuna
 trojan://KV63147582@selected-bison.rooster465.autos:443?security=tls&amp;sni=selected-bison.rooster465.autos#%40vpn_fortuna
 trojan://KiUXpE53Xd@www.7770031.xyz:39493?allowInsecure=0&sni=www.7770031.xyz#%40vpn_fortuna
 trojan://Kia6770aza-vpnjantit.com@83.217.9.70:443?security=tls&sni=tr1.vpnjantit.com&allowInsecure=1&fp=chrome&type=tcp#%40vpn_fortuna
+trojan://LSS6HLnp7IeEEJUcox@nl-1.tr202607.com:443?security=tls#%40vpn_fortuna
 trojan://LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu@de-1.hysteria.ltd:9443?security=tls&sni=de-1.hysteria.ltd#%40vpn_fortuna
 trojan://LYaOvuNXdQGTZNonhlRUKqOJcKVihzKY@103.168.154.2:889?security=tls&sni=cdn.cjhh.lol&type=tcp#%40vpn_fortuna
 trojan://LYaOvuNXdQGTZNonhlRUKqOJcKVihzKY@103.168.154.7:889?security=tls&sni=cdn.cjhh.lol&type=tcp#%40vpn_fortuna
@@ -1984,7 +1986,6 @@ trojan://MiTiVPN@151.101.56.6:443?sni=ssl.fastly.com&peer=ssl.fastly.com&securit
 trojan://MiTiVPN@151.101.56.7:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#%40vpn_fortuna
 trojan://MiTiVPN@167.82.101.75:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#%40vpn_fortuna
 trojan://MiTiVPN@167.82.76.27:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#%40vpn_fortuna
-trojan://MiTiVPN@167.82.79.164:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#%40vpn_fortuna
 trojan://MiTiVPN@167.82.96.58:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#%40vpn_fortuna
 trojan://MiTiVPN@185.31.18.255:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#%40vpn_fortuna
 trojan://MiTiVPN@199.232.217.242:80#%40vpn_fortuna
@@ -2911,6 +2912,7 @@ trojan://UO36402987@54.216.124.178:443/?type=tcp&security=tls&sni=warm-bass.roos
 trojan://UX82473651@13.125.69.162:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=engaging-toucan.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@13.212.81.3:443?security=tls&sni=holy-lamb.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@13.230.139.12:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=brief-glider.rooster465.autos#%40vpn_fortuna
+trojan://UX82473651@13.230.139.12:443?security=tls#%40vpn_fortuna
 trojan://UX82473651@13.230.91.226:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=musical-terrier.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@13.231.247.130:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=concrete-aardvark.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@16.144.66.136:443?sni=alert-titmouse.rooster465.autos&allowInsecure=0&type=tcp#%40vpn_fortuna
@@ -2968,14 +2970,11 @@ trojan://UX82473651@87.121.33.113:443?allowInsecure=0&security=tls&sni=glad-mall
 trojan://UX82473651@87.121.33.113:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&allowInsecure=1#%40vpn_fortuna
 trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#%40vpn_fortuna
-trojan://UX82473651@87.121.33.206:443?allowInsecure=0&security=tls&sni=inviting-serval.otter826.click#%40vpn_fortuna
-trojan://UX82473651@87.121.33.206:443?allowInsecure=0&sni=inviting-serval.otter826.click#%40vpn_fortuna
-trojan://UX82473651@87.121.33.206:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&allowInsecure=1#%40vpn_fortuna
-trojan://UX82473651@87.121.33.206:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&allowInsecure=1#%40vpn_fortuna
+trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@91.243.81.119:443?type=tcp&security=tls&sni=keen-mammal.otter826.click#%40vpn_fortuna
 trojan://UX82473651@94.177.131.173:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&allowInsecure=1#%40vpn_fortuna
@@ -3056,8 +3055,8 @@ trojan://UX82473651@fancy-javelin.rooster465.autos:443?security=tls&sni=fancy-ja
 trojan://UX82473651@fancy-javelin.rooster465.autos:443?security=tls&sni=fancy-javelin.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#%40vpn_fortuna
 trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=0&security=tls&sni=glad-mallard.otter826.click#%40vpn_fortuna
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp&security=tls&headerType=none&sni=glad-mallard.otter826.click&insecure=1&allowInsecure=1#%40vpn_fortuna
 trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#%40vpn_fortuna
-trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp&security=tls&fp=chrome&sni=glad-mallard.otter826.click#%40vpn_fortuna
 trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp#%40vpn_fortuna
 trojan://UX82473651@glorious-glider.rooster465.autos:443?sni=glorious-glider.rooster465.autos&allowInsecure=0&type=tcp#%40vpn_fortuna
 trojan://UX82473651@glorious-glider.rooster465.autos:443?allowInsecure=0&sni=glorious-glider.rooster465.autos#%40vpn_fortuna
@@ -3091,7 +3090,6 @@ trojan://UX82473651@inviting-ferret.rooster465.autos:443?sni=inviting-ferret.roo
 trojan://UX82473651@inviting-ferret.rooster465.autos:443?sni=inviting-ferret.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@inviting-ferret.rooster465.autos:443?type=tcp#%40vpn_fortuna
 trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#%40vpn_fortuna
-trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://UX82473651@kind-stork.rooster465.autos:443?sni=kind-stork.rooster465.autos&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://UX82473651@kind-stork.rooster465.autos:443?security=tls&sni=kind-stork.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@legible-ram.rooster465.autos:443?security=tls#%40vpn_fortuna
@@ -3104,7 +3102,6 @@ trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=0#%40vpn_for
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#%40vpn_fortuna
 trojan://UX82473651@logical-kodiak.otter826.click:443?fp=chrome&security=tls&sni=logical-kodiak.otter826.click&type=tcp#%40vpn_fortuna
-trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&path=%2f#%40vpn_fortuna
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&sni=logical-kodiak.otter826.click#%40vpn_fortuna
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#%40vpn_fortuna
 trojan://UX82473651@loved-shark.rooster465.autos:443?sni=loved-shark.rooster465.autos&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
@@ -3175,8 +3172,6 @@ trojan://UX82473651@organic-caribou.rooster465.autos:443?sni=organic-caribou.roo
 trojan://UX82473651@organic-caribou.rooster465.autos:443?security=tls&sni=organic-caribou.rooster465.autos#%40vpn_fortuna
 trojan://UX82473651@organic-caribou.rooster465.autos:443?security=tls#%40vpn_fortuna
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click&type=tcp#%40vpn_fortuna
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&type=tcp#%40vpn_fortuna
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&peer=peaceful-lamprey.otter826.click&security=tls#%40vpn_fortuna
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?security=tls&sni=peaceful-lamprey.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&type=tcp#%40vpn_fortuna
 trojan://UX82473651@pet-antelope.rooster465.autos:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=tls&sni=#%40vpn_fortuna
@@ -3261,8 +3256,8 @@ trojan://WOeXShhJpL@172.67.67.64:443/?type=tcp&security=tls&sni=09jzus.zdzdzd.xy
 trojan://WpfQAbO2wg@45.9.10.103:443?security=tls#%40vpn_fortuna
 trojan://WpfQAbO2wg@45.9.10.103:443/?type=tcp&security=tls#%40vpn_fortuna
 trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=tx-hy2&allowInsecure=1&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=tx-hy2&allowInsecure=1&type=tcp#%40vpn_fortuna
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?security=tls#%40vpn_fortuna
 trojan://XG59623478@concise-buck.rooster465.autos:443?security=tls&amp;insecure=0&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=concise-buck.rooster465.autos#%40vpn_fortuna
 trojan://XG59623478@stirring-dane.rooster465.autos:443?security=tls&amp;sni=stirring-dane.rooster465.autos#%40vpn_fortuna
 trojan://XuMweB2PWs@2.27.109.179:45464?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=2.27.109.179.sslip.io#%40vpn_fortuna
@@ -3354,7 +3349,6 @@ trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&s
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&fp=firefox&allowInsecure=0#%40vpn_fortuna
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&allowInsecure=0#%40vpn_fortuna
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?allowInsecure=1&type=tcp#%40vpn_fortuna
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=t21.emnode.top#%40vpn_fortuna
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#%40vpn_fortuna
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#%40vpn_fortuna
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top&type=tcp#%40vpn_fortuna
@@ -3390,11 +3384,9 @@ trojan://b09d2aaa443af97a@211.72.35.152:3389?security=tls#%40vpn_fortuna
 trojan://b09d2aaa443af97a@211.72.35.155:3389?security=tls#%40vpn_fortuna
 trojan://b09d2aaa443af97a@211.72.35.155:3389/?type=tcp&security=tls#%40vpn_fortuna
 trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-01.catcat321.com:20018?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
-trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-01.catcat321.com:20041?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-01.catcat321.com:20044?allowInsecure=1&sni=sclass-01.catcat321.com&type=tcp#%40vpn_fortuna
 trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-01.catcat321.com:20103?allowInsecure=1&sni=sclass-01.catcat321.com&type=tcp#%40vpn_fortuna
 trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-a1.catcat321.com:20051?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
-trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-a1.catcat321.com:20148?sni=us.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://b17fa17d-13a0-4e8a-a398-8e549ea8b208@23.227.38.11:443/?type=tcp&security=tls&sni=syndication-statutes-wanted-logo.trycloudflare.com&allowInsecure=1#%40vpn_fortuna
 trojan://b21af1e78d194c2093aabbee770c8529@118.142.17.238:443?security=tls&sni=www.gpt123.one&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://b26e31e5-eac1-45b0-9069-83830bd69521@20.187.85.198:443?security=tls&sni=hkt.iamnotagoodman.com#%40vpn_fortuna
@@ -4277,7 +4269,6 @@ trojan://bpb-trojan@104.25.48.219:443/?type=tcp&security=tls&sni=adagio.us.kg&al
 trojan://bpb-trojan@104.25.7.183:443/?type=tcp&security=tls&sni=adagio.us.kg&allowInsecure=1#%40vpn_fortuna
 trojan://bpb-trojan@104.25.8.6:443?sni=adagio.us.kg#%40vpn_fortuna
 trojan://bpb-trojan@104.25.8.6:443/?type=tcp&security=tls&sni=adagio.us.kg#%40vpn_fortuna
-trojan://bpb-trojan@104.26.5.57:443?sni=kargar001.pages.dev&peer=kargar001.pages.dev&security=tls#%40vpn_fortuna
 trojan://bpb-trojan@104.26.7.62:443/?type=tcp&security=tls&sni=fcspring.ggff.net#%40vpn_fortuna
 trojan://bpb-trojan@104.27.205.63:443/?type=tcp&security=tls&sni=adagio.us.kg#%40vpn_fortuna
 trojan://bpb-trojan@104.27.30.100:443?sni=adagio.us.kg#%40vpn_fortuna
@@ -4480,6 +4471,7 @@ trojan://c85761bc-5d74-4ae5-b525-0d32443182fa@pt.mjt000.com:443/?type=tcp&securi
 trojan://c85761bc-5d74-4ae5-b525-0d32443182fa@ru.mjt000.com:443/?type=tcp&security=tls&sni=ru.mjt000.com#%40vpn_fortuna
 trojan://c85761bc-5d74-4ae5-b525-0d32443182fa@tr.mjt000.com:443/?type=tcp&security=tls&sni=tr.mjt000.com#%40vpn_fortuna
 trojan://c85761bc-5d74-4ae5-b525-0d32443182fa@waphk.mjt000.com:443/?type=tcp&security=tls&sni=waphk.mjt000.com#%40vpn_fortuna
+trojan://c89b4be208a7edb8edca2c3e847a5e3a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%40vpn_fortuna
 trojan://c97cf46e-1554-36cb-8b36-c3556b883dc4@104.21.75.121:443/?type=tcp&security=tls&sni=fr2a.88888806.xyz#%40vpn_fortuna
 trojan://c97cf46e-1554-36cb-8b36-c3556b883dc4@172.67.175.149:443/?type=tcp&security=tls&sni=fr2a.88888806.xyz#%40vpn_fortuna
 trojan://c98ab2ef8640ec92870b4132c33cd371@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%40vpn_fortuna
@@ -4489,6 +4481,7 @@ trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.172:10889/?type=tcp&security=t
 trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.228:10889/?type=tcp&security=tls&sni=web.max#%40vpn_fortuna
 trojan://ca2345ba-46e7-3991-b1b7-45d18954caf1@20.24.192.3:20712?security=tls&sni=ssl.ssl12.xyz#%40vpn_fortuna
 trojan://ca51d8ac-3ad4-4266-b038-bfc478c068d5@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%40vpn_fortuna
+trojan://ca51d8ac-3ad4-4266-b038-bfc478c068d5@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=1&sni=144.48.80.235&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003?allowInsecure=1&type=tcp#%40vpn_fortuna
@@ -4496,7 +4489,6 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=1&sni=157.254.38.210&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&allowInsecure=1#%40vpn_fortuna
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&path=/&allow_insecure=0#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&fp=chrome&type=tcp&path=/#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&fp=chrome#%40vpn_fortuna
@@ -4515,6 +4507,7 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@ddrr2.tube-cat.com:25476?allowInsecure=1&sni=r.kr3.cat.bilibili.com&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#%40vpn_fortuna
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#%40vpn_fortuna
@@ -4523,17 +4516,18 @@ trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=sclass-c2.catcat321.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&type=tcp#%40vpn_fortuna
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&path=/&allow_insecure=0#%40vpn_fortuna
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none&host=%2f%3fTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&path=%2f&allow_insecure=0#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#%40vpn_fortuna
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&fp=chrome&type=tcp&path=/#%40vpn_fortuna
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&fp=chrome&type=tcp&path=%2f#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&sni=hk.catxstar.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#%40vpn_fortuna
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#%40vpn_fortuna
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&path=%2f#%40vpn_fortuna
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp&path=%2f#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&peer=hk.catxstar.com&security=tls#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls#%40vpn_fortuna
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?type=tcp&sni=hk.catxstar.com#%40vpn_fortuna
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#%40vpn_fortuna
 trojan://cad5a49f-14e5-4a05-aae9-c5df8fad394f@172.67.143.250:443/?type=tcp&security=tls&sni=C1wSdm.777162.Xyz#%40vpn_fortuna
 trojan://cb1f26aa437d4bfa9b841d28503ce8cc@198.41.220.5:443?security=tls&sni=jobscareertoday.com&type=tcp#%40vpn_fortuna
@@ -4552,6 +4546,7 @@ trojan://ce2c0460-561f-11ef-b79c-1239d0255272@15.204.234.166:443/?type=tcp&secur
 trojan://ce8b8b30ebba45f2a38dd608b85e8628@104.19.159.10:443/?type=tcp&security=tls&sni=jobscareerfortoday.com#%40vpn_fortuna
 trojan://ceaea123-1b4b-469b-8358-bcd5f5529305@104.208.100.101:443?security=tls&sni=uk.liangyuandian.top#%40vpn_fortuna
 trojan://cfbabf31-2cf6-40ca-9688-abbb682370aa@cn.speedabc.xyz:32002?security=tls&sni=jp-bgp.speedaccelerate.com#%40vpn_fortuna
+trojan://d050aca3-9df2-4461-90ec-92373c1d7636@v2jp.k1.ssnss.live:44184?security=tls#%40vpn_fortuna
 trojan://d06a3f01-1ff0-4792-9b8e-a5a604bc74a2@168.138.43.89:443?security=tls#%40vpn_fortuna
 trojan://d0d08cddacc3190ea81b1b792e1b5fde@36.151.251.36:30534/?type=tcp&security=tls#%40vpn_fortuna
 trojan://d1478689-439c-4590-b7ce-36e786a02dc3@107.181.161.163:443?security=tls&sni=107.181.161.163#%40vpn_fortuna
@@ -4585,7 +4580,6 @@ trojan://d6ed263c-3f14-44db-bfee-cfcc26b234d1@107.172.217.30:443?security=tls&sn
 trojan://d716e745-62f8-498e-af97-3a1e096d8c84@xieyi.jddg.me:443?security=tls&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://d7336719-df8e-4902-a7e1-8ff2c324eda3@edge02.themars.top:31106/?type=tcp&security=tls#%40vpn_fortuna
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@157.254.38.210:20051?allowInsecure=1&sni=157.254.38.210&type=tcp#%40vpn_fortuna
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@217.217.222.230:20028?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%40vpn_fortuna
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20027?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#%40vpn_fortuna
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20028?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#%40vpn_fortuna
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20051?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#%40vpn_fortuna
@@ -4596,7 +4590,7 @@ trojan://d9064589-74af-432a-9390-5d8a9da281bf@sclass-00.catcat321.com:20103?allo
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=1&sni=107.174.218.92&type=tcp#%40vpn_fortuna
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&allowInsecure=1#%40vpn_fortuna
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=1&type=tcp#%40vpn_fortuna
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&fp=chrome&type=tcp&path=/#%40vpn_fortuna
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&fp=chrome&type=tcp&path=%2f#%40vpn_fortuna
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?fp=chrome&security=tls&sni=107.174.218.92&type=tcp#%40vpn_fortuna
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&peer=107.174.218.92&security=tls#%40vpn_fortuna
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&sni=#%40vpn_fortuna
@@ -4673,7 +4667,7 @@ trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?security=tls&sni=so
 trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80/?type=tcp&security=tls&sni=namayesh.com#%40vpn_fortuna
 trojan://e169856c-7c19-4908-9bdf-448dc846163a@144.21.56.16:443?security=tls&flow=xtls-rprx-vision&sni=www.0wolf.com&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://e1c12e6f-a555-4ff8-b071-1e09dd5d91e6@94.23.78.106:443/?type=tcp&security=tls&allowInsecure=1#%40vpn_fortuna
-trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%40vpn_fortuna
+trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&peer=tyy129.magiclampcloud.com&security=tls#%40vpn_fortuna
 trojan://e23f408a-012e-4030-8b31-02022031cb50@129.146.135.157:443?security=tls#%40vpn_fortuna
 trojan://e26a229d-e8f2-4ff9-8c7d-58a9d83ee437@139.180.146.200:8886?allowInsecure=1#%40vpn_fortuna
 trojan://e26a229d-e8f2-4ff9-8c7d-58a9d83ee437@139.180.146.200:8886?sni=139.180.146.200#%40vpn_fortuna
@@ -4739,9 +4733,13 @@ trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildc
 trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com#%40vpn_fortuna
 trojan://f0eb8c92ce8946aaba856569cff1a16b@resources.findlocaljobnetworkandbuildcommunityconnections.com:443?security=tls#%40vpn_fortuna
 trojan://f0eb8c92ce8946aaba856569cff1a16b@sherasheba.com:443/?type=tcp&security=tls&allowInsecure=1#%40vpn_fortuna
+trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@cdn.664667.xyz:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev&ws=1&wspath=/?ed=2560#%40vpn_fortuna
 trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@cdn.664667.xyz:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev#%40vpn_fortuna
+trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@cdns.doon.eu.org:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev&ws=1&wspath=/?ed=2560#%40vpn_fortuna
 trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@cdns.doon.eu.org:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev#%40vpn_fortuna
+trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@saas.sin.fan:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev&ws=1&wspath=/?ed=2560#%40vpn_fortuna
 trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@saas.sin.fan:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev#%40vpn_fortuna
+trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@www.nexusmods.com:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev&ws=1&wspath=/?ed=2560#%40vpn_fortuna
 trojan://f0ebd662-288e-42cd-b679-87c4b4f587e4@www.nexusmods.com:443?allowInsecure=1&sni=djdjdj-7wo.pages.dev#%40vpn_fortuna
 trojan://f0ee7e4a-a550-3283-ba18-13cb6bbb7836@103.136.185.28:3516/?type=tcp&security=tls&sni=origin-a.akamaihd.net&allowInsecure=1#%40vpn_fortuna
 trojan://f0ee7e4a-a550-3283-ba18-13cb6bbb7836@35.78.173.41:443/?type=tcp&security=tls&sni=upos-hz-mirrorakam.akamaized.net&allowInsecure=1#%40vpn_fortuna
@@ -4754,7 +4752,6 @@ trojan://f10d81d8-ad4b-300a-825b-f54f515bd06e@us1.jjzgy.live:443?security=tls&sn
 trojan://f181b265-5fd4-456e-ad2d-c9b0446e0d51@aafrtpfxr.jpl01i9zjfegelp.5xfsur8v62.gosdk.xyz:27001?security=tls&sni=q08m.vgraxiw73s.hasyaf.cn#%40vpn_fortuna
 trojan://f1963001-20c7-464b-8a66-c15ba6f798d0@tw01.henet.top:30000?security=tls#%40vpn_fortuna
 trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@146.56.189.146:443?security=tls#%40vpn_fortuna
-trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@45.64.22.41:443?security=tls&sni=jgw2.gaox.ml#%40vpn_fortuna
 trojan://f2191442-1436-3d79-801e-80d8de896c73@104.21.66.223:443/?type=tcp&security=tls&sni=jp2-july.88888802.xyz&allowInsecure=1#%40vpn_fortuna
 trojan://f2191442-1436-3d79-801e-80d8de896c73@104.21.66.223:443/?type=tcp&security=tls&sni=jp2-july.88888802.xyz#%40vpn_fortuna
 trojan://f2191442-1436-3d79-801e-80d8de896c73@172.67.164.181:443/?type=tcp&security=tls&sni=jp2-july.88888802.xyz&allowInsecure=1#%40vpn_fortuna
@@ -4785,12 +4782,10 @@ trojan://fa9a512a-eab5-4cdf-b559-14922eb3948e@aws-hk03.aikun.online:443?security
 trojan://fab16fff-d149-417c-bdef-4bfcf2333bbe@hkt.iamnotagoodman.com:443#%40vpn_fortuna
 trojan://faf42aa0a9ad4c1e@134.195.101.32:3306?security=tls&sni=n2.gladns.com&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://fafb4232-9659-4867-886d-e47f4bda283e@149.56.132.41:80?allowInsecure=1&sni=ca1.trojanvh.xyz#%40vpn_fortuna
-trojan://fafb4232-9659-4867-886d-e47f4bda283e@149.56.132.41:80?security=tls&sni=ca1.trojanvh.xyz#%40vpn_fortuna
 trojan://fca01448-d84a-436e-9aec-3be1ebdfb350@199.34.228.178:443/?type=tcp&security=tls#%40vpn_fortuna
 trojan://fddd2348-b67b-49aa-aaca-085d32f3f6fb@217.79.181.82:443?security=tls&sni=download.xn--mes358acgm99l.com&allowInsecure=1&type=tcp#%40vpn_fortuna
 trojan://fefba36d-5142-42f1-b14d-db5249511d93@172.67.152.170:443/?type=tcp&security=tls&sni=5ttt.191288.xyz#%40vpn_fortuna
 trojan://ff478153-9df6-4a86-bb72-7bfc28532e45@165.22.30.47:443?security=tls&headerType=none&type=tcp&sni=soft98.ir#%40vpn_fortuna
-trojan://ffa7b2ef-fffe-4643-b67c-f9fb9fa65766@trj.thugiping.com:443?sni=grmtrj.thugiping.com&peer=grmtrj.thugiping.com&security=tls#%40vpn_fortuna
 trojan://ffaac02033b3fd3458f2aec9386da59b@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%40vpn_fortuna
 trojan://fri4wn77p7urww5on3bt@185.212.171.204:58670?security=tls&headerType=none&type=tcp&sni=ads.x5.ru#%40vpn_fortuna
 trojan://fuck@42.236.73.72:443?security=tls&sni=www.zitian.cnhttp%2F1.1&type=tcp#%40vpn_fortuna
@@ -4842,7 +4837,6 @@ trojan://humanity@104.19.229.21:443?sni=www.calmloud.com&peer=www.calmloud.com&s
 trojan://humanity@104.21.37.56:443?security=tls&sni=www.volumeroot.com&alpn=h3,#%40vpn_fortuna
 trojan://humanity@104.26.15.137:443?allowInsecure=1&sni=www.ignitelimit.com#%40vpn_fortuna
 trojan://humanity@139.59.186.54:443?path=%2Fassignment&amp;security=tls&amp;fm=tlshello-0-len&amp;insecure=0&amp;host=www.volumeroot.com&amp;fp=unsafe&amp;type=ws&amp;allowInsecure=0&amp;sni=www.volumeroot.com#%40vpn_fortuna
-trojan://humanity@141.193.213.11:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#%40vpn_fortuna
 trojan://humanity@143.246.136.156:443?path=%2Fassignment&amp;security=tls&amp;fm=tlshello-0-len&amp;insecure=0&amp;host=www.volumeroot.com&amp;fp=unsafe&amp;type=ws&amp;allowInsecure=0&amp;sni=www.volumeroot.com#%40vpn_fortuna
 trojan://humanity@144.31.182.130:443?path=%2Fassignment&amp;security=tls&amp;alpn=http%2F1.1&amp;fm=tlshello-0-len&amp;insecure=0&amp;host=www.volumeroot.com&amp;fp=unsafe&amp;type=ws&amp;allowInsecure=0&amp;sni=www.volumeroot.com#%40vpn_fortuna
 trojan://humanity@172.64.152.23:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#%40vpn_fortuna
@@ -4930,7 +4924,6 @@ trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68
 trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?sni=e2295065d9dfa0c4.valfena.ir&type=tcp&fp=chrome#%40vpn_fortuna
 trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?security=tls&headerType=&type=tcp&sni=e2295065d9dfa0c4.valfena.ir#%40vpn_fortuna
 trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?type=tcp&security=tls&sni=e2295065d9dfa0c4.valfena.ir#%40vpn_fortuna
-trojan://mI7wiFfe88IJluAcsjrTeA@77.90.11.152:4075?security=tls&sni=e2295065d9dfa0c4.valfena.ir#%40vpn_fortuna
 trojan://mMIywuxBtHHOAwAkkpwiCmBXIlKOysGv@209.38.66.47:6105?allowInsecure=1&sni=hotspot-unlimited.com#%40vpn_fortuna
 trojan://mMIywuxBtHHOAwAkkpwiCmBXIlKOysGv@209.38.66.47:6105?security=tls&sni=hotspot-unlimited.com#%40vpn_fortuna
 trojan://mainssh-opoksjhh@172.67.73.39:443?security=tls&sni=sg3tws.mainssh.xyz&allowInsecure=1&type=tcp#%40vpn_fortuna
@@ -4959,8 +4952,6 @@ trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?sni=dl2.rahetejarat.com&peer=dl2.rah
 trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?path=%2FWWEiIlL225IiiILl&amp;security=tls&amp;insecure=0&amp;host=dl1.rahetejarat.com&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=dl2.rahetejarat.com#%40vpn_fortuna
 trojan://nzrc4ma4087c1ukr@188.114.96.5:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#%40vpn_fortuna
 trojan://o1p2q3r4-5678-9bcd-0abc-1234abcdef56@104.21.25.160:443/?type=tcp&security=tls&sni=trojan.workers.dev#%40vpn_fortuna
-trojan://oD-xsnWFXMGSrZgR5XHRePGy8p1d7Vv3@141.98.189.36:443?security=tls&sni=pl-tr.beer.career&alpn=http%2F1.1&fp=firefox#%40vpn_fortuna
-trojan://oD-xsnWFXMGSrZgR5XHRePGy8p1d7Vv3@45.88.176.10:443?security=tls&sni=jp-tr.offmode.tech#%40vpn_fortuna
 trojan://oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1@109.206.241.10:449?type=tcp&security=tls&encryption=none&fp=edge&sni=russiapower.accesscam.org#%40vpn_fortuna
 trojan://oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1@109.206.241.10:449?security=tls&sni=russiapower.accesscam.org#%40vpn_fortuna
 trojan://op2o51YGRO@104.22.3.78:2083?security=tls&sni=rayeganvasehame.flchlast.online&type=tcp#%40vpn_fortuna
@@ -5433,6 +5424,7 @@ trojan://tune7jerky7HAYRICK@96.126.123.244:443?security=tls&sni=ap-northeast-1.o
 trojan://u.0c3S2V328E6hb8DVhZTNaIzFZX1+aY1J@38.60.226.48:443/?type=tcp&security=tls#%40vpn_fortuna
 trojan://u93yPGuY2zgIsisJZKS2QzJzg@201.10.90.81:443?security=tls&sni=HL-FREEDOM-2.UNDEF.NETWORK#%40vpn_fortuna
 trojan://u93yPGuY2zgIsisJZKS2QzJzg@78.17.171.62:443?allowInsecure=0&sni=FREETOPLAY-2.TETRIS-GAME.WORLD#%40vpn_fortuna
+trojan://uThbm8eGmXZ7GKqnWy@nl-4.tr202507.com:443?security=tls#%40vpn_fortuna
 trojan://v2whz6ahmyy2f84j@subtu.charsoulink3.ir:2087?sni=pus.mmdaqaorg2.ir&headerType=none&allowInsecure=0&type=tcp&insecure=0&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&fp=android#%40vpn_fortuna
 trojan://vP%21XvZBNdw.e%2AddSgmH%21@104.19.9.47:2096?allowInsecure=0&sni=N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV&ws=1&wspath=%2Ftr%2FlqCTAonDgcErIZylZuNyy%3Fed%3D2560#%40vpn_fortuna
 trojan://vP%21XvZBNdw.e%2AddSgmH%21@188.114.96.3:2096?allowInsecure=0&sni=n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev&ws=1&wspath=%2Ftr%2FZFttmjSqvda5ohOQ%3Fed%3D2560#%40vpn_fortuna
@@ -5551,5 +5543,5 @@ trojan://zgRfB1MMJDJ65rwKSnGCZuzLpTiUSfgzHmTb26ye7mM=@lm10.ehsanazizi-speed-serv
 trojan://zgRfB1MMJDJ65rwKSnGCZuzLpTiUSfgzHmTb26ye7mM=@lm10.ehsanazizi-speed-server.com:2127?type=tcp&security=tls&sni=lm10.ehsanazizi-speed-server.com&fp=chrome&alpn=h2%2Chttp%2F1.1#%40vpn_fortuna
 trojan://zgRfB1MMJDJ65rwKSnGCZuzLpTiUSfgzHmTb26ye7mM=@lm10.ehsanazizi-speed-server.com:2127?type=tcp&security=tls&sni=lm10.ehsanazizi-speed-server.com&fp=chrome#%40vpn_fortuna
 trojan://zgRfB1MMJDJ65rwKSnGCZuzLpTiUSfgzHmTb26ye7mM%3D@lm10.ehsanazizi-speed-server.com:2127?sni=lm10.ehsanazizi-speed-server.com&type=tcp#%40vpn_fortuna
-trojan://zvRKizLDqZZZ%2BBIwkIua50o%2BBQ3w2OLzk1tXIaGTjwk%3D@lm10.ehsanazizi-speed-server.com:2127?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=lm10.ehsanazizi-speed-server.com#%40vpn_fortuna
-trojan://zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=@lm10.ehsanazizi-speed-server.com:2127?sni=lm10.ehsanazizi-speed-server.com&type=tcp&alpn=h2%2Chttp%2F1.1&fp=chrome#%40vpn_fortuna
+trojan://zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=@lm10.ehsanazizi-speed-server.com:2127?security=tls&alpn=h2,http/1.1&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&sni=lm10.ehsanazizi-speed-server.com#%40vpn_fortuna
+trojan://zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=@lm10.ehsanazizi-speed-server.com:2127?sni=lm10.ehsanazizi-speed-server.com&type=tcp&alpn=h2,http/1.1&fp=chrome#%40vpn_fortuna
