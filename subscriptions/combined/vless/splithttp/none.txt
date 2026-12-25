@@ -15,7 +15,6 @@ vless://028caef1-1852-4074-884b-993e8baf4fd7@89.187.187.13:80?security=none&type
 vless://028caef1-1852-4074-884b-993e8baf4fd7@89.187.187.19:80?security=none&type=splithttp&path=%2Fadmin#%40vpn_fortuna
 vless://028caef1-1852-4074-884b-993e8baf4fd7@89.187.187.20:80?security=none&type=splithttp&path=%2Fadmin#%40vpn_fortuna
 vless://028caef1-1852-4074-884b-993e8baf4fd7@89.187.187.5:80?security=none&type=splithttp&path=%2Fadmin#%40vpn_fortuna
-vless://57212577-bcb4-4381-a1de-74f13ec99671@www.parspack.com:8080?path=%2FMdVpnSec%3Fed%3D2048&security=none&encryption=none&host=MDvpnsec-mdvpnSEC-MDvpnsec.PlusFood.org.&type=splithttp#%40vpn_fortuna
 vless://5967d95c-7bcb-42c4-9f3d-45b263bc0d2c@188.165.38.75:2087?type=splithttp&path=%2Fkbserver%3Fed%3D2087&host=speedtest.net&security=none#%40vpn_fortuna
 vless://Filter-Shcan@188.34.194.165:443?type=splithttp&path=/&host=&security=none#%40vpn_fortuna
 vless://b317c76b-b97a-4fd5-b0aa-9e5be7c928d2@speedtest.gcore.com:80?encryption=none&security=none&sni=*.gcore.com&alpn=http%2F1.1&fp=chrome&allowInsecure=1&type=splithttp&host=rubika.co.net&path=%2Fws#%40vpn_fortuna
