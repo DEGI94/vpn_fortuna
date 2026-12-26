@@ -344,11 +344,11 @@ vless://1efdef9d-31e6-4273-b64e-de6451a85b62@188.245.125.19:32578?security=none&
 vless://1efdef9d-31e6-4273-b64e-de6451a85b62@nanishopact.ramvadminshop.com:32578?security=none&encryption=none&host=fast.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://1f16665f-bde8-4324-9721-3ff56f481511@178.21.161.94:56189/?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://1f216ab5-b0bb-44f4-8222-a05eb8c8cc7c@194.36.174.160:15300?encryption=none&security=none&type=tcp&headerType=none&note=@FreeOnlineVPN#%40vpn_fortuna
-vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&amp;encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&amp;host=play.googleapis.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=http&amp;type=tcp#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com/&headerType=http&type=tcp#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com/&headerType=http&type=tcp#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com/?&headerType=http&type=tcp#%40vpn_fortuna
+vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=http&type=tcp#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&headerType=http&host=play.googleapis.com/%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=http&type=tcp#%40vpn_fortuna
 vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=http&type=tcp#%40vpn_fortuna
@@ -544,7 +544,8 @@ vless://33002e6d-83b5-43b9-8501-bea7391cb1e1@38.60.208.238:8080?security=none&en
 vless://33039dbe-8889-42f1-9aeb-ecfbfa2a1640@104.18.32.69:2095?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://33039dbe-8889-42f1-9aeb-ecfbfa2a1640@104.18.32.69:2095/?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://331855d9-b6fb-468c-bf93-a5712d1fdfa0@poland.starlink6.us:46940?security=none&encryption=none&host=play.google.com&headerType=http&type=tcp#%40vpn_fortuna
-vless://333f362a-d02f-4edb-b4da-0341666c6763@vroute.noafra.ir:80?security=none&encryption=mlkem768x25519plus.native.0rtt.dIlH-v3d-enHj-08NhFX4933gydT5aJel7JfzEnXhXM&host=tgju.org&headerType=http&type=tcp&path=%2Fapi%2Fv1%2Fstream#%40vpn_fortuna
+vless://333f362a-d02f-4edb-b4da-0341666c6763@vroute.noafra.ir:80?security=none&type=tcp&headerType=http&path=%2Fapi%2Fv1%2Fstream&host=tgju.org&encryption=mlkem768x25519plus.native.0rtt.dIlH-v3d-enHj-08NhFX4933gydT5aJel7JfzEnXhXM#%40vpn_fortuna
+vless://333f362a-d02f-4edb-b4da-0341666c6763@vroute.noafra.ir:80?security=none&encryption=mlkem768x25519plus.native.0rtt.dIlH-v3d-enHj-08NhFX4933gydT5aJel7JfzEnXhXM&host=tgju.org&headerType=http&type=tcp#%40vpn_fortuna
 vless://335789dd-7b29-4983-9896-d83c7648f261@85.133.200.32:4444/?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://33659f3a-e55c-4276-8900-f656e9c4075a@xbm016bm.selqora.ir:31663?security=none&encryption=none&host=apple.com&headerType=none&type=tcp#%40vpn_fortuna
 vless://33659f3a-e55c-4276-8900-f656e9c4075a@xbm016bm.selqora.ir:31663?security=&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
@@ -556,6 +557,7 @@ vless://3485b061-a6ce-4e8a-b5ed-f272a69abc9e@13.43.127.179:443?path=%2FCpanel%2F
 vless://34910ea6-b982-aafc-78b6-4297a01cdbe8@multipanel-production-02a0.up.railway.app:443?encryption=none&amp;security=tls&amp;sni=multipanel-production-02a0.up.railway.app&amp;fp=chrome&amp;alpn=http/1.1&amp;type=ws&amp;path=/ws/34910ea6-b982-aafc-78b6-4297a01cdbe8&amp;host=multipanel-production-02a0.up.railway.app#%40vpn_fortuna
 vless://351afbcd-eacc-4a41-b314-f2e70d6956c5@da--llas.bntabriz.ir:25565?security=none&encryption=mlkem768x25519plus.native.0rtt.dQbYeJPo4efEGu8T4Gy-A_GIFQcUik9J9LhlksRcNEU&host=ss-w.bntabriz.ir&headerType=http&type=tcp#%40vpn_fortuna
 vless://35228d96-64b9-4616-9f2d-080936bb37ff@109.248.201.24:10443?encryption=none&security=none&type=tcp&sni=109.248.201.24&fp=chrome#%40vpn_fortuna
+vless://352745db-0302-4e04-922a-800b7e5ad7e5@dl.bluemusic.us.ci:2087?alpn=h2,http/1.1,h3&fm={#%40vpn_fortuna
 vless://3536e1fa-0850-44d1-b123-925ce12476cf@dey.lnmarketplace.net:443?mode=stream-one&amp;path=%2Fkavir&amp;security=tls&amp;alpn=h2&amp;encryption=none&amp;insecure=0&amp;host=dey.lnmarketplace.net&amp;fp=firefox&amp;type=xhttp&amp;allowInsecure=0&amp;sni=dey.lnmarketplace.net#%40vpn_fortuna
 vless://357669c2-e067-4be1-b213-2c0c647c90a7@104.20.19.131:443?alpn=h3,h2,http/1.1&fm={#%40vpn_fortuna
 vless://357669c2-e067-4be1-b213-2c0c647c90a7@104.21.117.209:443?alpn=h3,h2,http/1.1&fm={#%40vpn_fortuna
@@ -629,6 +631,7 @@ vless://3e1eed6a-ab4e-437b-aa49-f9578a008fee@ip.sb:2083?encryption=mlkem768x2551
 vless://3e1eed6a-ab4e-437b-aa49-f9578a008fee@skk.moe:2083?encryption=mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY&amp;security=tls&amp;sni=rnus1.466688.xyz&amp;fp=chrome&amp;alpn=h2%2Chttp%2F1.1%2Ch3&amp;type=xhttp&amp;host=rnus1.466688.xyz&amp;path=%2Fsecure-xhttp%3Ftg%40QiangLieTuiJian&amp;mode=packet-up&amp;extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#%40vpn_fortuna
 vless://3e1eed6a-ab4e-437b-aa49-f9578a008fee@time.is:2083?encryption=mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY&amp;security=tls&amp;sni=rnus1.466688.xyz&amp;fp=chrome&amp;alpn=h2%2Chttp%2F1.1%2Ch3&amp;type=xhttp&amp;host=rnus1.466688.xyz&amp;path=%2Fsecure-xhttp%3Ftg%40QiangLieTuiJian&amp;mode=packet-up&amp;extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#%40vpn_fortuna
 vless://3e3cec72-9eb4-4aa2-834d-b3c641ef1e6d@165.22.200.45:45323?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
+vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F#%40vpn_fortuna
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@107.181.155.99:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@leviko-tr9676.shopingggg.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&path=%2F&host=play.googleapis.com#%40vpn_fortuna
@@ -672,7 +675,6 @@ vless://4077de3d-64cb-41cb-bee2-9178210e5fb4@167.233.54.146:2087?security=none&e
 vless://408e08b4-4e08-4819-9eb6-0e660ec87530@5.254.14.165:443?type=tcp&amp;flow=xtls-rprx-vision&amp;headerType=none&amp;sni=cdn4-81.yahoo.com&amp;security=reality&amp;fp=chrome&amp;sid=abe4a59b9f2407e3&amp;pbk=CMkW1axrhEXoiJ6anMz9XEjlfqlAtEZya7L0b5ZPMyw&amp;encryption=none#%40vpn_fortuna
 vless://40b7d140-2ae6-4ef5-a1bd-46c430bf89ab@cdn.melodyshopone2.ir:8080?path=%2F&amp;security=none&amp;encryption=none&amp;host=cdn.melodyshopone2.ir&amp;type=ws#%40vpn_fortuna
 vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=%2Fvless%2F&amp;security=&amp;encryption=none&amp;host=sc-thenetherlands1.09vpn.com&amp;type=ws#%40vpn_fortuna
-vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80#%40vpn_fortuna
 vless://410bc842-c3df-4fc5-9e11-0feab5c97d64@f4b61e0e9a62.salzivo.ir:80?encryption=mlkem768x25519plus.native.0rtt.M4vppjt28_QZFh7eZ9xAn8VfWgHnTM9kGhqKl5VDuHg&security=none&type=tcp&headerType=http&path=%2F&host=ssh.webdade.com#%40vpn_fortuna
 vless://410bc842-c3df-4fc5-9e11-0feab5c97d64@r52eed005a3085a38.valzema.ir:2086?encryption=mlkem768x25519plus.native.0rtt.uP-6FIkE_DZM-cVlEinTAx0VTX2rRZYCrXDEwuhETGg&security=none&type=tcp&headerType=http&flow=xtls-rprx-vision&path=%2F&host=support-shield.nvidia.it#%40vpn_fortuna
 vless://412c08d3-d2c4-4a29-a7ce-bc16d6ca6d79@dl10-1.app9.ir:2042?encryption=mlkem768x25519plus.random.0rtt.5TsQef1M4OsXkGx5TqJ9W-ul464KCTuQ3ui4l84phHg&security=none&type=tcp&headerType=http&path=/&host=play.google.com#%40vpn_fortuna
@@ -698,7 +700,6 @@ vless://434cd366-748e-4ec6-91f5-df027467ff8b@193.107.48.162:37829?flow=&headerTy
 vless://434cd366-748e-4ec6-91f5-df027467ff8b@193.107.48.162:37829/?encryption=none&host=fast.com&type=tcp&headerType=http#%40vpn_fortuna
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?encryption=none&amp;fp=&amp;pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&amp;security=reality&amp;sid=81628ceb&amp;sni=ch3.skskks.top&amp;type=grpc#%40vpn_fortuna
 vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&amp;path=%2Fxh&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=fi1.detectivegame.world&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=fi1.detectivegame.world#%40vpn_fortuna
-vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=%2Fxh&amp;security=tls&amp;alpn=h2&amp;encryption=none&amp;host=fi1.detectivegame.world&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=fi1.detectivegame.world#%40vpn_fortuna
 vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?mode=auto&amp;path=%2F%3F%3Fed&amp;security=reality&amp;encryption=none&amp;pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&amp;host=pimg.mycdn.me&amp;type=xhttp&amp;sni=pimg.mycdn.me#%40vpn_fortuna
 vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@167.17.70.66:443?path=%2F700gvl-us-free&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=fr-free.fastestrelay.com&amp;type=ws&amp;allowInsecure=0&amp;sni=fr-free.fastestrelay.com#%40vpn_fortuna
 vless://43b3d811-cd66-4d0e-9011-b2eba8b26856@iran.dnshop.sbs:52423/?encryption=none&flow=&host=zula.ir&type=tcp&headerType=http#%40vpn_fortuna
@@ -709,13 +710,13 @@ vless://44573770-963a-41f5-a080-3cc11e4957a2@82.24.203.37:2087?encryption=none&a
 vless://449c0271-91e8-4620-9c5b-843948c6a71f@195.244.41.145:19026?security=none&type=tcp&host=www.speedtest.net&path=/@DarkTeam_VPN&headerType=http#%40vpn_fortuna
 vless://44aded6c-a012-452b-8e13-04d5f15a659f@89.44.242.222:46822?security=none&fp=chrome&type=tcp&packetEncoding=xudp&encryption=none#%40vpn_fortuna
 vless://44bd6953-bb51-422d-bc44-d38ce005bb6e@65.109.215.173:2091?encryption=mlkem768x25519plus.native.0rtt.KWut9-MlmP77D3iHyRedEYXjtaAhlMfm3UHzqqQwnh4&headerType=http&host=testspeed-foreign.tci.ir&path=/@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---&security=none&type=tcp#%40vpn_fortuna
+vless://44c8fc74-7a63-4263-b12b-ad4daa8b97b1@dl.bluemusic.us.ci:2087?mode=packet-up&amp;path=%2Fmobile-review%2F472202-top-2026-camera-phone-blind-test%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1%2Ch3&amp;encryption=mlkem768x25519plus.native.0rtt.aU2L7qYajslrQN0kq2514OTrGnsKKGNEf9E_s4rMfzI&amp;fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22clients%22%3A%5B%5B%7B%22delay%22%3A0%2C%22packet%22%3A%22uRHFQ4yLmw0cDrNduMQg8Q%3D%3D%22%2C%22type%22%3A%22base64%22%7D%5D%5D%2C%22errors%22%3A%5B%5D%2C%22servers%22%3A%5B%5B%7B%22delay%22%3A1%2C%22packet%22%3A%22%22%2C%22type%22%3A%22str%22%7D%5D%5D%7D%2C%22type%22%3A%22header-custom%22%7D%5D%7D&amp;extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22250-1200%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%223200%22%2C%22maxConcurrency%22%3A%2264%22%2C%22maxConnections%22%3A0%7D%7D&amp;host=dl.bluenetdm.dpdns.org&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=dl.bluenetdm.dpdns.org#%40vpn_fortuna
+vless://44c8fc74-7a63-4263-b12b-ad4daa8b97b1@dl.bluemusic.us.ci:443?path=%2Finterviews%2F472306-iran-phone-registry-fee-adjustment%2F&amp;security=tls&amp;alpn=http%2F1.1%2Ch2%2Ch3&amp;encryption=mlkem768x25519plus.native.0rtt.MiHKuUT4Ska1aF3te7_gYCuk38O2b6hkJKkxYrKRDhI&amp;fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22clients%22%3A%5B%5B%7B%22delay%22%3A0%2C%22packet%22%3A%22865pSVZUUJ%2BBKh4TNAyqTw%3D%3D%22%2C%22type%22%3A%22base64%22%7D%5D%5D%2C%22errors%22%3A%5B%5D%2C%22servers%22%3A%5B%5B%7B%22delay%22%3A1%2C%22packet%22%3A%22%22%2C%22type%22%3A%22str%22%7D%5D%5D%7D%2C%22type%22%3A%22header-custom%22%7D%5D%7D&amp;host=dl.bluenetdm.dpdns.org&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=dl.bluenetdm.dpdns.org#%40vpn_fortuna
 vless://44de73bc-eb6d-429d-9c2f-ec0a6e4a6681@my.configfast.site:4013?security=none&encryption=none&host=bale.ai%2Cweb.splus.ir%2Cigap.net&headerType=http&type=tcp#%40vpn_fortuna
 vless://45016458-a8c5-4e3f-814a-437145e4dd4f@p.maxiko.ir:2086?mode=auto&amp;path=%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=mlkem768x25519plus.native.0rtt.HAdY5_9P30LdPS2KrAnCjr5-17u184nqZ49My7O8QmU&amp;extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;insecure=0&amp;host=p.maxiko.ir&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=p.maxiko.ir#%40vpn_fortuna
 vless://4534d7c9-c5dd-490a-9f14-75245f58ae01@51.195.149.115:26475/?type=tcp&encryption=none#%40vpn_fortuna
 vless://459a27d0-8782-48b8-8048-564afcd03196@168.119.103.176:8585?security=&encryption=none&host=www.dell.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://45e2918b-5cb0-4c9f-9ce6-32cc4d36f1c9@85.133.197.82:17468?encryption=none&security=none&type=tcp&headerType=http#%40vpn_fortuna
-vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443#%40vpn_fortuna
-vless://45e66283-51ea-4184-8104-bef27b73b989@8cc3e3t.us12.safetunn.shop:443#%40vpn_fortuna
 vless://46153d1a-ebe7-4218-9155-19618285a286@89.47.197.157:1720?security=none&type=tcp&host=speedtest.net&headerType=http#%40vpn_fortuna
 vless://46153d1a-ebe7-4218-9155-19618285a286@ir.bamtech.site:1720?encryption=none&security=none&type=tcp&headerType=http&host=speedtest.net#%40vpn_fortuna
 vless://46153d1a-ebe7-4218-9155-19618285a286@ir.bamtech.site:1720/?encryption=none&flow=&host=speedtest.net&type=tcp&headerType=http#%40vpn_fortuna
@@ -760,7 +761,6 @@ vless://4a66b519-dda4-47c4-8e79-fc67bc7dc196@all97-vip.f-sub.com:9456/?encryptio
 vless://4a923161-156f-4914-8cac-762fb2433bfb@144.48.11.146:43000?encryption=none&flow=xtls-rprx-vision&security=none&sni=144.48.11.146&type=tcp&headerType=none#%40vpn_fortuna
 vless://4abf3cbb-e59b-400c-be80-bdfc2685696a@helixop.myddns.me:39748?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://4abf3cbb-e59b-400c-be80-bdfc2685696a@helixop.myddns.me:39748?security=&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
-vless://4abf3cbb-e59b-400c-be80-bdfc2685696a@helixop.myddns.me:39748?headerType=none&type=tcp&encryption=none&security=none#%40vpn_fortuna
 vless://4adf2f05-a009-4dba-8690-71ae72bfb409@dl6.hidata.online:7001/?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://4bb35928-40bb-4bf3-95f1-9efdc4169147@159.223.209.139:46964?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://4bc774b9-d313-4db1-badf-8c11fca077ac@hozix.ge.takrah.xyz:22?flow=&type=tcp&headerType=http&host=hubspot.com&path=&security=none#%40vpn_fortuna
@@ -871,11 +871,13 @@ vless://5488f821-2f39-4aee-832a-078e2ac14717@3.13.163.21:8880?security=none&encr
 vless://5488f821-2f39-4aee-832a-078e2ac14717@3.13.163.21:8880?security=none&type=tcp#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.99.69:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.21.83.94:443?path=%2F&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=xx.jimobenpao.com&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?path=%2F&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@172.64.150.17:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@172.67.67.89:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.67.74.177:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@188.164.248.18:443?path=%2F&amp;security=tls&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@bestcf.030101.xyz:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
 vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.hk:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=xx.jimobenpao.com&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=xx.jimobenpao.com#%40vpn_fortuna
@@ -1020,7 +1022,6 @@ vless://64a71d69-333f-4b1e-8300-ff2701426508@31.57.185.253:15424?encryption=none
 vless://652ae64c-d370-4edb-a271-0fbb0a72fc30@198.41.193.160:80?encryption=none&security=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@141.164.34.105:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=cloudflare.com&amp;fp=random&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;sid=d4b7e8c1a9f2b3e5&amp;packetEncoding=xudp#%40vpn_fortuna
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@141.164.54.56:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=cloudflare.com&amp;fp=random&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;sid=d4b7e8c1a9f2b3e5&amp;packetEncoding=xudp#%40vpn_fortuna
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014#%40vpn_fortuna
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.215.16:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=cloudflare.com&amp;fp=random&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;sid=d4b7e8c1a9f2b3e5&amp;packetEncoding=xudp#%40vpn_fortuna
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.197.93:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=cloudflare.com&amp;fp=random&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;sid=d4b7e8c1a9f2b3e5&amp;packetEncoding=xudp#%40vpn_fortuna
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.233.85:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=cloudflare.com&amp;fp=random&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;sid=d4b7e8c1a9f2b3e5&amp;packetEncoding=xudp#%40vpn_fortuna
@@ -1177,6 +1178,8 @@ vless://6fab89df-d5c3-4d73-8df5-897ca352bfe8@87.120.106.130:443?encryption=none&
 vless://6fab89df-d5c3-4d73-8df5-897ca352bfe8@87.120.106.130:8443?encryption=mlkem768x25519plus.native.0rtt.Tt3F4ltcxzjel8xVLU9ymKuPhdYTFwbhtfPTCI-UdB8&headerType=http&host=play.google.com&path=/&security=none&type=tcp#%40vpn_fortuna
 vless://6fdcddbd-cebb-486e-b292-d023b26d7137@94.182.147.145:4146?security=none&type=tcp&headerType=http#%40vpn_fortuna
 vless://703bdfdf-6480-4317-a643-8a4093296eb5@tg4.basevip4.best:2088/?encryption=none&flow=&type=tcp&headerType=http#%40vpn_fortuna
+vless://7044c50d-2ff7-4f42-9351-1f7f99aaa886@63.184.201.29:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&path=/Cpanel/Api/Logs/key=93bwal29a9dj081wvyj2xozv67e61f35l7cnelgx38veetbizrlzowwy069i4xbg?ed#%40vpn_fortuna
+vless://7044c50d-2ff7-4f42-9351-1f7f99aaa886@63.184.201.29:443?path=/Cpanel/Api/Logs/key=93bwal29a9dj081wvyj2xozv67e61f35l7cnelgx38veetbizrlzowwy069i4xbg?ed#%40vpn_fortuna
 vless://7044c50d-2ff7-4f42-9351-1f7f99aaa886@aws37-7f78.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93bwal29a9dj081wvyj2xozv67e61f35l7cnelgx38veetbizrlzowwy069i4xbg&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws37-7f78.ir-learn.com#%40vpn_fortuna
 vless://7060231d-b9ba-495f-a218-bf427940cf3e@18.175.117.127:443?security=&encryption=none&host=play.googleapis.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://70f5d3b8-7d31-4d7d-9467-e43752d66fca@sub.shadowsokstes.WoRkErs.DeV:2096?path=vless-ws%2F%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;alpn=h2,http/1.1&amp;host=sub.shadowsokstes.WoRkErs.DeV&amp;fp=randomized&amp;type=ws&amp;sni=sub.shadowsokstes.WoRkErs.DeV#%40vpn_fortuna
@@ -1210,10 +1213,8 @@ vless://7340e0d4-9087-40a5-b705-a744689f4ae0@em-1.webnama.com.tr:3799/?encryptio
 vless://73796e63-0000-4000-8000-000000000000@172.67.151.77:443?path=%2Fsync&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=nahan-core.fatitelegram.workers.dev&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=nahan-core.fatitelegram.workers.dev#%40vpn_fortuna
 vless://7396c077-f5cb-4808-84ca-92f268d79b3d@3.71.80.241:443/?type=tcp&encryption=none#%40vpn_fortuna
 vless://73b6b7ac-e4e7-4014-9361-6b0dd108ce1b@f96eb7fd66d4.salzivo.ir:5548?encryption=mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M&security=none&type=tcp&headerType=http&path=%2F&host=tgju.org#%40vpn_fortuna
-vless://73b6b7ac-e4e7-4016-9361-6b0dd108ce1b@f96eb7fd66d4.salzivo.ir:5548?security=none&amp;encryption=mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M&amp;host=tgju.org%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=http&amp;type=tcp#%40vpn_fortuna
 vless://73b6b7ac-e4e7-4016-9361-6b0dd108ce1b@f96eb7fd66d4.salzivo.ir:5548?security=none&encryption=mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M&host=tgju.org&headerType=http&type=tcp#%40vpn_fortuna
 vless://73b6b7ac-e4e7-4016-9361-6b0dd108ce1b@f96eb7fd66d4.salzivo.ir:5548?security=none&encryption=mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M&host=tgju.org%2F%3FTELEGRAM---canfingV2rayNG---canfingV2rayNG---canfingV2rayNG---canfingV2rayNG&headerType=http&type=tcp#%40vpn_fortuna
-vless://73b6b7ac-e4e7-46c2-9361-6b0dd108ce1b@54a2930ba989.salzivo.ir:443?mode=auto&amp;pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&amp;path=%2F312e4eea1f%2F%3F%40MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=daniel.global.ssl.fastly.net&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=0&amp;sni=office.net#%40vpn_fortuna
 vless://73bcd72f-9545-4cb8-8daf-7d004501880d@104.26.12.227:2096?&amp;security=tls&amp;fp=chrome&amp;sni=shanxp.dpdns.org&amp;type=ws&amp;headerType=none&amp;host=shanxp.dpdns.org&amp;path=%2F#%40vpn_fortuna
 vless://73e10f2a-bb9a-40c1-8e2c-ebfe0dac1dac@185.243.51.67:21760?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://73eed38e-09ea-4c07-aa95-c53684400d68@91.107.160.130:33819?security=&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
@@ -1247,6 +1248,7 @@ vless://76aa0ce6-04df-4b40-9642-a9bdb3efc38d@italy.aparat-movies-download.ir:425
 vless://76e2a322-1c23-4c91-b2e1-40944d23fc48@iran87.nootkasound7.com:556/?encryption=none&flow=&type=tcp&headerType=http#%40vpn_fortuna
 vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.21:2096?vcn=specialforces.asia&amp;path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&amp;security=tls&amp;alpn=h2&amp;encryption=none&amp;insecure=0&amp;host=specialforces.asia&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=specialforces.asia#%40vpn_fortuna
 vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.21:2096?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&amp;security=tls&amp;alpn=h2&amp;encryption=none&amp;insecure=0&amp;host=specialforces.asia&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=specialforces.asia#%40vpn_fortuna
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=specialforces.asia&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=specialforces.asia#%40vpn_fortuna
 vless://76fd8cd7-cff8-42fa-9b65-d10532536ae7@2.59.223.72:667?security=&encryption=none&headerType=&type=tcp#%40vpn_fortuna
 vless://7715a37f-866a-4845-8c1c-4ee7d450ac96@pasarguardmmmmkeje.vahidzhv.ir:5057?security=none&encryption=none&headerType=http&type=tcp#%40vpn_fortuna
 vless://7715a37f-866a-4845-8c1c-4ee7d450ac96@pasarguardpanelmmd.vipneninet.ir:5059?security=none&encryption=none&headerType=http&type=tcp#%40vpn_fortuna
@@ -1554,7 +1556,6 @@ vless://84e71dfb-1fd8-417c-b2da-e42777b8a7a0@127.0.0.1:1234?security=none&type=t
 vless://8525fe74-67e6-4a55-8a26-95f227bd1384@68.183.65.82:2083?encryption=none&amp;fp=chrome&amp;host=lucky-sky-0104.alvlirm444.workers.dev&amp;path=%2F&amp;security=tls&amp;sni=lucky-sky-0104.alvlirm444.workers.dev&amp;type=ws#%40vpn_fortuna
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?encryption=none&amp;packetEncoding=xudp#%40vpn_fortuna
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
-vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?encryption=none&packetEncoding=xudp#%40vpn_fortuna
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&type=tcp&encryption=none#%40vpn_fortuna
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&type=tcp&sni=159.195.207.238#%40vpn_fortuna
@@ -1655,11 +1656,11 @@ vless://8fcea46c-36b5-4db7-be67-4d2d82638f0b@37.27.211.10:4928?security=none&typ
 vless://8fcea46c-36b5-4db7-be67-4d2d82638f0b@37.27.211.10:4928/?encryption=none&host=speedtest.net&type=tcp&headerType=http#%40vpn_fortuna
 vless://8fcea46c-36b5-4db7-be67-4d2d82638f0b@all92-vip.f-sub.com:4928?security=none&encryption=none&host=speedtest.net&headerType=http&type=tcp#%40vpn_fortuna
 vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F&packetEncoding=xudp#%40vpn_fortuna
-vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40vpn_fortuna
-vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&host=play.googleapis.com#%40vpn_fortuna
+vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F#%40vpn_fortuna
 vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&headerType=http&host=play.googleapis.com#%40vpn_fortuna
 vless://900606a3-cf07-4680-a589-f81f039e3a85@172.235.175.57:35351?security=none&allowInsecure=0&encryption=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://900ca7c5-6c69-4536-b0f8-efa4e3976016@51.79.89.68:443?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
+vless://9015c509-fcfe-46b9-b417-cebac4a0273b@52.32.174.95:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=aws36-dec3.ir-learn.com#%40vpn_fortuna
 vless://9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?path=/Cpanel/Api/Logs/key=ai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud#%40vpn_fortuna
 vless://902c5d96-482c-46c2-a9c9-8726bf536344@188.121.108.224:64845?encryption=mlkem768x25519plus.native.0rtt.RocbSBRKp8YKmlltkC_PL7Vd9mhufeIKeeuYP33jnhY&security=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://903daa6f-534c-4f4a-bbc8-024993f5cb01@www.speedtest.net:443?path=/CMlsadnCISdss#%40vpn_fortuna
@@ -2068,6 +2069,7 @@ vless://b4d2cb44-6eaf-48e7-adcb-5a7c49bddd8d@104.18.203.232:2095/?type=tcp&encry
 vless://b5149096-0c64-46cd-b7d3-6cef8762b7a9@3.226.223.214:8880?encryption=none&security=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://b5149096-0c64-46cd-b7d3-6cef8762b7a9@44.231.59.69:8880?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://b5149096-0c64-46cd-b7d3-6cef8762b7a9@44.231.59.69:8880?security=none&type=tcp#%40vpn_fortuna
+vless://b5441b0d-2147-4898-8a6a-9b2c87f58382@190.93.245.232:8443?path=%2F%3Fed%3D&security=none&type=tcp#%40vpn_fortuna
 vless://b596aa90-018c-41c6-8589-b59891d9cf74@speednet-api-production-d863.up.railway.app:443?encryption=none&amp;security=tls&amp;sni=speednet-api-production-d863.up.railway.app&amp;type=ws&amp;host=speednet-api-production-d863.up.railway.app&amp;path=%2F5KdBDKW_EoaK#%40vpn_fortuna
 vless://b5e3d701-3b7e-4fc6-a107-5c82a3f8b414@79.127.70.72:443?security=none&encryption=none&host=archlinux.org&headerType=http&type=tcp#%40vpn_fortuna
 vless://b5e3d701-3b7e-4fc6-a107-5c82a3f8b414@79.127.70.72:443?security=none&type=tcp&host=archlinux.org&headerType=http#%40vpn_fortuna
@@ -2097,6 +2099,7 @@ vless://b7d53932-18b4-49dd-86bc-8584a68134e3@94.130.99.166:58807?security=none&t
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&packetEncoding=xudp&encryption=none#%40vpn_fortuna
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&sni=150.95.109.109&type=tcp#%40vpn_fortuna
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp#%40vpn_fortuna
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?#%40vpn_fortuna
 vless://b852270a-1283-4ea8-8a2f-5bae8e644a3e@38.55.146.153:13000/?type=tcp&encryption=none#%40vpn_fortuna
 vless://b859e648-4e71-4db3-920a-dc7390046f11@3.140.252.133:443?encryption=none&amp;fp=chrome&amp;pbk=3mjL5FEMCwWdkzX4QlKvHGTYoLSqly1vKClU0ALU3TQ&amp;security=reality&amp;sid=0b20b924e4eaf5&amp;sni=www.cloudflare.com&amp;spx=%2F2a4d572eee53080&amp;support-x25519mlkem768=true&amp;type=tcp#%40vpn_fortuna
@@ -2134,6 +2137,8 @@ vless://badb069f-4acd-4206-bf9a-c4bda80d55ca@mrvip.wineston.site:1001/?type=tcp&
 vless://baf97198-0de7-4cba-aa68-f47e463edec1@angel.wowwow851.ir:20873?type=tcp&security=none&headerType=none&encryption=none#%40vpn_fortuna
 vless://bb60ea48-70e1-414a-b441-86a5e40686de@193.151.158.164:1106?encryption=none&security=none&type=tcp&headerType=http&host=creativecommons.org#%40vpn_fortuna
 vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?encryption=none&amp;security=tls&amp;sni=freenettunneling.sahanwickraramasinghe.tech&amp;alpn=http/1.1&amp;fp=360&amp;type=ws&amp;host=freenettunneling.sahanwickraramasinghe.tech&amp;path=/&amp;packetEncoding=xudp#%40vpn_fortuna
+vless://bb92a111-892e-48a9-ab64-18e263edd643@188.114.99.137:8443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=freenettunneling.sahanwickraramasinghe.tech&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=freenettunneling.sahanwickraramasinghe.tech#%40vpn_fortuna
+vless://bb92a111-892e-48a9-ab64-18e263edd643@188.114.99.137:8443?path=/?TELEGRAM#%40vpn_fortuna
 vless://bbae89d2-ff2a-4c76-bf5e-28d33099867b@arsim2.bestfrends.ir:2094/?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://bc1aa246-f99d-45d5-b46a-e0c938f4c9b3@104.237.250.27:17674?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://bc4f49dc-2c50-49ac-b8fa-d3020a5e65de@91.99.125.215:443/?encryption=none&flow=&host=zula.ir&type=tcp&headerType=http#%40vpn_fortuna
@@ -2154,6 +2159,7 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELE
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=qq&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%40vpn_fortuna
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG--canfingV2rayNG%3Fed%3D2560&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=qq&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%40vpn_fortuna
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=qq&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%40vpn_fortuna
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--#%40vpn_fortuna
 vless://bdb67bdd-9f24-4555-bdb4-b768567ae239@vioplex.fast.hosting-ip.com:80?mode=auto&amp;path=%2Ffree%3Fed%3D2048&amp;security=none&amp;encryption=none&amp;host=Free_proxyu.org&amp;type=xhttp#%40vpn_fortuna
 vless://bdc4302a-f0ac-4176-83d9-977cb84044f7@www.speedtest.net:2082?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://bdc4302a-f0ac-4176-83d9-977cb84044f7@www.speedtest.net:2082/?type=tcp&encryption=none&flow=#%40vpn_fortuna
@@ -2195,6 +2201,10 @@ vless://c28b9935-9392-48e9-947a-abad1ad9c933@tr.subscriptionservice.ir:8443?secu
 vless://c297349a-02e0-435e-99e9-d6364cba6afd@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://c297349a-02e0-435e-99e9-d6364cba6afd@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=http&type=tcp#%40vpn_fortuna
 vless://c2b0f077-5ef5-462f-b70c-cefb718b1155@165.245.241.161:440?encryption=none&type=tcp&headerType=http&host=play.google.com&path=/&security=none#%40vpn_fortuna
+vless://c2b921e6-d4d0-482f-9961-f1ead72ccb56@45.144.48.83:11101?encryption=mlkem768x25519plus.native.0rtt.TkAu2SyjMALnNVGWEJa96LcXmnez8SNLRjZkziZsy08&security=none&type=tcp&headerType=none#%40vpn_fortuna
+vless://c2b921e6-d4d0-482f-9961-f1ead72ccb56@45.144.48.83:15508?encryption=mlkem768x25519plus.native.0rtt.xAIY84Kudwo_IJJEVq9bRSDNi1KFQ0awjGJEXxwSbwA&security=none&type=tcp&headerType=none#%40vpn_fortuna
+vless://c2b921e6-d4d0-482f-9961-f1ead72ccb56@45.144.48.83:24613?encryption=mlkem768x25519plus.native.0rtt.qjtsIAPOG-gNL00WeQyS2m4h0AreG3qjL0rmZXJylHM&security=none&type=tcp&headerType=none#%40vpn_fortuna
+vless://c2b921e6-d4d0-482f-9961-f1ead72ccb56@45.144.48.83:27126?encryption=mlkem768x25519plus.native.0rtt.49lXYAMcSBW9j_f0JTjLraLeWyycPstxhAq2_GNs3DA&security=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://c2d7a1c7-6cc4-4fc9-9cb9-a425511f6dcb@araq.pedianic.ir:659?security=none&encryption=mlkem768x25519plus.native.0rtt.trYfsJawIkAWcVbGxnUfQ_APN-c_vSc0ozyD5fGV5tKno_XLwls-9Udi0rAPhso2FrHOBlMZFBzN3yZtKDvJY6tgTqprEmY8G1E8LhQzQFzMztCBnrAZDzKU_lN24qzJU5rCg_B6awJBqWwZ36WEx2JqWeMKCLVx60qIvhPPpzmcW9xcXVsPHEq0lqgG2JVWWpJPLydnEnpRVTHGBGrF9kAXnUrPmjKoMDOhMzgDoZIbM-wf14teztIf7kRTT4KikZdS1-MHGMqmL4m46EsTJhaQSrgbx3imE2yhJ9mXCtWrviIAkTsjbhEpzlSiEFXCrMiMOHcygwmNLCLN5GMr4DIMlDuUn6yi1zay61Wy2_auoqAr3zWH2jQA1Ha3OOGLbbyIA1GCkHjLRnHMSPRUY9dbP1ZJYxrBzNuWoscV9oWXjoC-sehoBVwyiQHL58i3MZNirWWZ22m-Dnmqgktv0ExOTux1FDVAx8DIGpWJsZa-2AhdjQeWdegL_npnU-sLAEdo1_Vvk7kALui875EDHfpz3iiJegNj9nI7ELmMYlC9Bgx2HNSjPke32Ypg--U1BdBjallGVMSwobfGHQBccuM_GBt31hY42NRTCFqAtiLGD9y4F3t35gV2OHlGcpZKQSJBYDwhSWNBydA5PkfIGLYSToJQPUxzjbV6wjfFyxlZJQDGvQqOktXGEyiUjqwG0WFrgbmRA8tqttN5vcd4KISqJaS-f-uZzeS52gse_0VbdAmxTTttpoinbtrE0OV-GlAmo1E_oWuVVHs__wuLFWJwHNWgxfynA9hsddOvFKZ4ymSGLBJM6eu6VuIXwOkmdDUr5ICJIXcWWeWRtEEGLDg4razP4FdbfBw18gRH2cFCovqcHKULArkHbNKOpviB7Rl6lqCC42OGyYMZj0W0_ixJLBAZzmeUNeDA5WoubaoGenO0N6Gn2gJ7I7bMS_owpvLCVvMRiJCUUtB1b2E0aIBWtRQ3lAGvF9qO3BDPevikDbuL4aMfgMq2DFGWyYMBb5xBKehUZoVduPJhFfWc0Jud6XGE8lF440Fqa-aIk2d_t0psAHVkp4WeguyNEGduEhMFzhCLt8s2yXS9Gxk2JjRZSapTdFOPgTKG3hg9CucCJMtR2PxbqbZuL4gM-uAORLajqiWRZhG5xMGHbZbP8GBaXQJBafI28gaPbwg4COmTAUoqlIZ3cKagqnGgXyOzqctjj_m5RLeAhRUze0ONqEREZMM0dpsEsHJC6UUbFmoAWhAX16yc8tBc_jFlUqq6UHiIujEmkNDL8xbHs4MgTYspeoyrIDIRy7oqG3lHoOKzljQiRPCKCsC3dPxoLWQ2llSRlwyHbxnIUTaDIrXLQAE6cqwqLSCxrQtGqMciShGHpRqsSPatUZy7ury6IHUEVngBbGqPbKOMxqC-kJNE9xkh-ccQ2HZflpVBDxkgn7pS2ISfv4BvWHJN0IRNScm9wGWzgkjDEnK2f-grJYtB_EqbYRjKvYNLZdcuMwV1CDchNddsXVm217p30Wkt2LRv51i-TFfoGMzEoZiyp7bKDRJwZleibo0bg6eVLBbBLbM&headerType=none&type=tcp#%40vpn_fortuna
 vless://c2ec47f4-873f-573f-7d8d-d79d7ad452e6@38.180.27.182:5901?security=none&allowInsecure=1&fp=chrome&type=tcp&packetEncoding=xudp&encryption=none#%40vpn_fortuna
 vless://c30da8f2-29f1-4bb6-8cbb-1d23331f7033@ip1-fast.tyryqyserver.ir:80/?type=tcp&encryption=none&flow=#%40vpn_fortuna
@@ -2258,10 +2268,8 @@ vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@rubygems.org:80?encryption=mlkem768
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:2020?encryption=mlkem768x25519plus.native.0rtt.DV0FWDqzb19HvIDWTD9wuLm0vKssz-U-4P9j7aP9PmU&extra={#%40vpn_fortuna
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:2086?encryption=mlkem768x25519plus.native.0rtt.yukP-qgfnbvuSmnHuY369WnfHb0JqmQTxTYLqfntP34&security=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:2086?encryption=mlkem768x25519plus.native.0rtt.yukP-qgfnbvuSmnHuY369WnfHb0JqmQTxTYLqfntP34&security=none&type=tcp#%40vpn_fortuna
-vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:2086?security=none&type=tcp#%40vpn_fortuna
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:24109?security=none&encryption=mlkem768x25519plus.native.0rtt.W9JgQVcuFw8whsaB1md5n00qIb-zZcte1MIMvqamyQc&headerType=none&type=tcp#%40vpn_fortuna
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:24109?encryption=mlkem768x25519plus.native.0rtt.W9JgQVcuFw8whsaB1md5n00qIb-zZcte1MIMvqamyQc&security=none&type=tcp#%40vpn_fortuna
-vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexjet.ir:24109?security=none&type=tcp#%40vpn_fortuna
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@s.vnexshop.ir:2087?path=%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1%2Ch3&amp;encryption=mlkem768x25519plus.native.0rtt.7fT1C4bZ60a7c0NiPGIortkDQDpQJI8YjS6VGuyyMhY&amp;insecure=0&amp;host=s.vnexshop.ir&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=s.vnexshop.ir#%40vpn_fortuna
 vless://c890cd6d-45dc-4389-bffd-d1e8fe4d2852@speedtest.net:80?encryption=mlkem768x25519plus.native.0rtt.juoteMo-xYcaa7sI_sxDRAiSWX_WgybAWU_0EY2yWT8&extra={#%40vpn_fortuna
 vless://c8b6a94f-eb38-4b68-9ae7-fadc7d690e16@dlarm.kuckenpq.ir:8880?security=&encryption=none&host=zula.ir&headerType=http&type=tcp#%40vpn_fortuna
@@ -2326,7 +2334,6 @@ vless://d2733ae6-44e7-4b14-8c2d-3f5bef74cdec@xn-usa.dbsll.ir:20001/?encryption=n
 vless://d2d42f0d-5090-4901-bb7d-8ce85cfb8142@192.142.53.38:16529?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://d2d42f0d-5090-4901-bb7d-8ce85cfb8142@192.142.53.38:16529/?type=tcp&encryption=none&flow=#%40vpn_fortuna
 vless://d2ec9ee3-d875-4735-9176-e6252c08a178@217.18.90.81:443?security=none&sni=neshan.org&type=tcp&host=neshan.org&path=/&headerType=http#%40vpn_fortuna
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&fp=chrome&type=tcp&packetEncoding=xudp&encryption=none#%40vpn_fortuna
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?&type=tcp&headerType=none&path=%2F#%40vpn_fortuna
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&sni=57.129.131.200#%40vpn_fortuna
@@ -2510,10 +2517,7 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.17.74:22223?encryption=none&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.17.74:22224?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.17.74:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.240.196:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.240.196:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.240.196:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.240.196:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.40.107:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.41.243:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.41.243:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.135.41.243:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2531,9 +2535,7 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.158.26:22222?encryption=none&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.158.26:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.158.26:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.159.213:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.190.99:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.190.99:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.190.99:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.223.99:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.223.99:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.223.99:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2541,7 +2543,9 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.247.210:22223?security=&encry
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.94.235:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.94.235:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.94.235:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.111.208:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.111.208:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.111.208:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.111.208:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.111.208:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.140.13:22224?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
@@ -2570,8 +2574,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.243.75:22222?encryption=none&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.243.75:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.243.75:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.247.144:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.247.144:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.247.144:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.247.144:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.119.66:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.119.66:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2656,12 +2658,11 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.71.113:22224?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.91.227:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.91.227:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.91.227:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.101.112:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.151.71:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.151.71:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.151.71:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.164.61:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.164.61:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.164.61:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.164.61:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.166.199:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.166.199:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2680,6 +2681,7 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.155.45:22223?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.155.45:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.237.77:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.237.77:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.150.227:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.150.227:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.150.227:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.60.150.227:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2700,7 +2702,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.102.151:22224?encryption=non
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.111.158:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.111.158:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.111.158:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.111.158:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.111.158:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.151.243:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.151.243:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2758,6 +2759,9 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.27.76:22223?encryption=none&se
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.127.124:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.127.124:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.127.124:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.145.4:22223?security=none&encryption=none&headerType=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.16.186:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.16.186:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2767,12 +2771,14 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.8.50.211:22224?encryption=none&se
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.154.127:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.154.127:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.154.127:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.27.169:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.27.169:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.27.169:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.35.152:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.35.152:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.176.35.152:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.104.48:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.104.48:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.158.16:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.158.16:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.158.16:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.40.108:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2783,7 +2789,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.200.68:22223?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.200.68:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.28.85:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.28.85:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.213.143:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.222.143:22223?encryption=none&security=none&type=tcp&headerType=none#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.235.104:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.180.235.104:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2823,6 +2828,7 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.42.237:22222?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.42.237:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.42.237:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.46.120:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.46.120:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.54.224:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.54.224:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.54.224:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2862,8 +2868,8 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.28.81:22223?encryption=none&s
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.28.81:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.58.135:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.58.135:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.93.1:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.93.1:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.93.1:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.24.141:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.24.141:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.24.141:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2873,11 +2879,10 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.44.241:22224?encryption=none&
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.45.106:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.45.106:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.45.45.106:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22222?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22222?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22223?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&security=none&type=tcp#%40vpn_fortuna
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22223?encryption=none&amp;security=none&amp;type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22224?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22224?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.148.54:22222?encryption=none&security=none&type=tcp#%40vpn_fortuna
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.148.54:22223?encryption=none&security=none&type=tcp#%40vpn_fortuna
@@ -2946,8 +2951,6 @@ vless://e7e1e726-b30f-477a-a308-3138e62a8d21@vip-tun.korluma.ir:14256?security=n
 vless://e7e1e726-b30f-477a-a308-3138e62a8d21@vip-tun.korluma.ir:15088?security=none&encryption=mlkem768x25519plus.native.0rtt.cvVZFxCx1D3ly-0N5EXakc6tYVadDChlE35mpu3MvwU&host=netmeli.korluma.ir&headerType=http&type=tcp#%40vpn_fortuna
 vless://e7e1e726-b30f-477a-a308-3138e62a8d21@vip-tun.korluma.ir:22068?security=none&encryption=mlkem768x25519plus.native.0rtt.Bu8yO8-6D_u_FmDErot6eFF0r-mdLO4d5dtUReMad3k&host=play.google.com&headerType=http&type=tcp#%40vpn_fortuna
 vless://e7e1e726-b30f-477a-a308-3138e62a8d21@vip-tun.korluma.ir:8010?security=none&encryption=mlkem768x25519plus.native.0rtt.Qu4km2yZ6QAhjFVVooUz7HaqfY01CIucSDrRPJY4rBw&host=netmeli.korluma.ir&headerType=http&type=tcp#%40vpn_fortuna
-vless://e7e1e726-b30f-477a-a308-3138e62a8d21@VipTun-Conf.korluma.ir:8010?security=&amp;encryption=mlkem768x25519plus.native.0rtt.Qu4km2yZ6QAhjFVVooUz7HaqfY01CIucSDrRPJY4rBw&amp;host=netmeli.korluma.ir&amp;headerType=http&amp;type=tcp#%40vpn_fortuna
-vless://e7e1e726-b30f-477a-a308-3138e62a8d21@VipTun-Conf.korluma.ir:8010?security=&encryption=mlkem768x25519plus.native.0rtt.Qu4km2yZ6QAhjFVVooUz7HaqfY01CIucSDrRPJY4rBw&host=netmeli.korluma.ir&headerType=http&type=tcp#%40vpn_fortuna
 vless://e832bf0a-66ce-4bb6-97f1-ad1c663543f6@49.13.5.118:58642?security=none&encryption=none&host=speedtest.net&headerType=http&type=tcp#%40vpn_fortuna
 vless://e86a3662-9b31-4d59-bc80-9e8644749b95@91.196.163.140:14430?path=/vless&security=none&encryption=none&host=91.196.163.140?ed#%40vpn_fortuna
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@13.141.37.75:443?mode=gun&amp;security=reality&amp;encryption=none&amp;pbk=XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4&amp;type=grpc&amp;serviceName=7dbc047fd74c&amp;sni=9d8461g.nl18.h1clayd.click&amp;sid=12fc100d0217c44e#%40vpn_fortuna
