@@ -16,9 +16,9 @@ vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?allowInsecure=0&t
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?type=ws&security=tls&encryption=none&sni=trx.tools&path=%2Fsession&host=api.14887277.xyz&alpn=http/1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?&security=tls&fp=chrome&sni=fade.api.14887277.xyz&type=ws&headerType=none&host=fade.api.14887277.xyz&path=%2Fsession-ws#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=/session-ws&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#%40vpn_fortuna
+vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?&security=tls&fp=chrome&sni=cdn.dobrotogether.fun&type=ws&headerType=none&host=cdn.dobrotogether.fun&path=%2Fsession-ws#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443/?type=ws&encryption=none&flow=&host=cdn.dobrotogether.fun&path=%2Fsession-ws&security=tls&sni=cdn.dobrotogether.fun&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
-vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?type=ws&encryption=none&host=cdn.playremote.stream&path=%2Fsession-ws&security=tls&sni=cdn.playremote.stream&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?type=ws&security=tls&fp=chrome&sni=cdn.playremote.stream&host=cdn.playremote.stream#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?&security=tls&sni=cdn.playremote.stream&type=ws&headerType=none&host=cdn.playremote.stream&path=%2Fsession-wsfp%3Dchrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443/?type=ws&encryption=none&flow=&host=cdn.playremote.stream&path=%2Fsession-ws&security=tls&sni=cdn.playremote.stream&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
@@ -83,7 +83,6 @@ vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.7.18:443?type=ws&encryption=
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.7.18:443/?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&path=%2FJOKERRVPN_BIA_CHANEL%40JOKERRVPN&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=random#%40vpn_fortuna
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443/?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
-vless://004ebee8-b102-4e9b-a6dd-620d587f5ff4@fra.huge-b.com:2053?fp=chrome&security=tls&sni=fra.huge-b.com&type=ws#%40vpn_fortuna
 vless://004f2313-d484-48f6-9434-f8191d34a5bd@2.56.179.86:880?security=&encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&headerType=none&type=tcp#%40vpn_fortuna
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?path=/vl/uS3nCneDSYbdF04CAp?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=f2AU50vwMiGE9OFTDa.NEtiZO14.WORkERs.DEv#%40vpn_fortuna
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?&security=tls&fp=chrome&sni=f2au50vwmige9oftda.netizo14.workers.dev&type=ws&headerType=none&host=f2au50vwmige9oftda.netizo14.workers.dev&path=%2Fvl%2FuS3nCneDSYbdF04CAp%3Fed#%40vpn_fortuna
@@ -98,3 +97,4 @@ vless://0058c215-ab1e-400c-a403-b5b2fda7e846@167.233.104.128:2096/?type=grpc&enc
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@167.233.36.115:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@167.233.69.85:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@167.82.0.1:80?path=%2F&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#%40vpn_fortuna
+vless://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.164.242:8080?type=ws&encryption=none&host=tr-cd.sublink-vip2.com&path=%2F#%40vpn_fortuna
