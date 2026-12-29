@@ -8,8 +8,9 @@ vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?encryption=none&s
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?&security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&headerType=none&path=%2F#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#%40vpn_fortuna
-vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?type=tcp&security=tls&fp=ios&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?allowInsecure=0&alpn=http/1.1&fp=chrome&host=cdn.dobrotogether.fun&path=/session-ws&security=tls&sni=cdn.dobrotogether.fun&type=ws#%40vpn_fortuna
+vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?type=ws&encryption=none&flow=&host=cdn.dobrotogether.fun&path=%2Fsession-ws&security=tls&sni=cdn.dobrotogether.fun&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
+vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443/?type=ws&encryption=none&flow=&host=cdn.dobrotogether.fun&path=/session-ws&security=tls&sni=cdn.dobrotogether.fun&alpn=http/1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?type=ws&security=tls&encryption=none&sni=trx.tools&path=%2Fsession&host=api.14887277.xyz&alpn=http/1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@api.14887277.xyz:443?&security=tls&fp=chrome&sni=fade.api.14887277.xyz&type=ws&headerType=none&host=fade.api.14887277.xyz&path=%2Fsession-ws#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=/session-ws&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#%40vpn_fortuna
@@ -97,4 +98,3 @@ vless://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.164.242:8080?type=ws&encrypt
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.164.242:8080/?type=ws&encryption=none&host=tr-cd.sublink-vip2.com&path=%2F#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.69.236:8080?type=ws&encryption=none&host=tr-cd.sublink-vip2.com&path=%2F#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.69.236:8080/?type=ws&encryption=none&host=tr-cd.sublink-vip2.com&path=%2F#%40vpn_fortuna
-vless://0058c215-ab1e-400c-a403-b5b2fda7e846@178.104.29.84:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
