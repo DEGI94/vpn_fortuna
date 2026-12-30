@@ -9,7 +9,6 @@ vless://01970283-51b9-4ad4-96ef-9dfc8ee3dd74@194.76.18.253:2087?security=tls&sni
 vless://01970283-51b9-4ad4-96ef-9dfc8ee3dd74@194.76.18.253:2087/?type=grpc&encryption=none&flow=&serviceName=%F0%9F%91%A8%E2%80%8D%F0%9F%9A%80Free%F0%9F%91%A8%E2%80%8D%F0%9F%9A%80&security=tls&sni=qauuf2.telzirrr.com.tr&fp=chrome#%40vpn_fortuna
 vless://02bd443d-55a4-473d-9ab7-8220a7521667@zula.ir:443?mode=gun&security=tls&encryption=none&alpn=h2&authority=&fp=chrome&type=grpc&serviceName=DEEcA5tSv2avdn0NmHKvDq7&sni=alpinelinuxmirrors.hamedandehsan.lat#%40vpn_fortuna
 vless://02e75d78-58ad-4a73-afca-24b781d8fd12@104.16.124.14:8443?&security=tls&sni=Isa.kasler.sbs&type=grpc&serviceName=&mode=gun#%40vpn_fortuna
-vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?alpn=h2&fp=chrome&security=tls&serviceName=3e99d50d5740985d&sni=poldernet.top&type=grpc#%40vpn_fortuna
 vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?alpn=h2&fp=firefox&security=tls&serviceName=3e99d50d5740985d&sni=poldernet.top&type=grpc#%40vpn_fortuna
 vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?fp=firefox&security=tls&serviceName=3e99d50d5740985d&sni=poldernet.top&type=grpc#%40vpn_fortuna
 vless://032f6acf-d1e0-4f95-bdaa-e913977f93e8@188.164.158.246:2053?encryption=none&security=tls&sni=connectingno.technewspaper.store&alpn=h2%2Chttp%2F1.1&type=grpc#%40vpn_fortuna
@@ -427,6 +426,7 @@ vless://4eec3909-c52f-4148-bf2a-5f800ecad7b8@190.93.244.103:443?security=tls&sni
 vless://4eec3909-c52f-4148-bf2a-5f800ecad7b8@190.93.245.101:443?security=tls&sni=V2ray.VPN-MIKEY.cfd&type=grpc&serviceName=@Vpn_Mikey%D8%8C@Vpn_Mikey&encryption=none#%40vpn_fortuna
 vless://4f4f65b0-62c4-46fe-9322-31339703ae5f@aszx.dearhossein-taktaz.ir:443?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=aszx.dearhossein-taktaz.ir#%40vpn_fortuna
 vless://4f9dba95-1415-4c2f-ba65-2d0285348ab9@104.25.43.248:443?&security=tls&sni=xn--mgb3dde08d.pinocchio1.ir.&type=grpc&serviceName=&mode=gun#%40vpn_fortuna
+vless://50b1b547-69ea-472e-96eb-5597bc25c204@mtn0.fedi.pw:443?security=tls&sni=opaso.sevenoseven.tech&alpn=h2%2Chttp%2F1.1&fp=chrome&type=grpc&serviceName=%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707%2C%40VPN707&encryption=none#%40vpn_fortuna
 vless://51d22c42-5342-4715-a927-1b76226dd4cf@104.17.2.183:8443?security=tls&sni=join-telegram-channel-vipv2rey.mamare.ir&type=grpc&serviceName=@vipv2rey@vipv2rey@vipv2rey&encryption=none#%40vpn_fortuna
 vless://51d22c42-5342-4715-a927-1b76226dd4cf@156.229.48.66:8443?security=tls&sni=join-telegram-channel-vipv2rey.mamare.ir&type=grpc&serviceName=@vipv2rey@vipv2rey@vipv2rey&encryption=none#%40vpn_fortuna
 vless://51d22c42-5342-4715-a927-1b76226dd4cf@162.159.44.200:8443?security=tls&sni=join-telegram-channel-vipv2rey.mamare.ir&type=grpc&serviceName=@vipv2rey@vipv2rey@vipv2rey&encryption=none#%40vpn_fortuna
@@ -958,7 +958,7 @@ vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=non
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=chrome&security=tls#%40vpn_fortuna
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?fp=edge&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc#%40vpn_fortuna
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&mode=gun&serviceName=138-124-86-230-sslip-io&packetEncoding=xudp&sni=138-124-86-230.sslip.io&fp=firefox#%40vpn_fortuna
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?fp=firefox&path=138-124-86-230-sslip-io&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc#%40vpn_fortuna
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&path=138-124-86-230-sslip-io&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&fp=firefox#%40vpn_fortuna
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#%40vpn_fortuna
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&sni=138-124-86-230.sslip.io&fp=firefox&type=grpc#%40vpn_fortuna
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?fp=ios&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc#%40vpn_fortuna
@@ -995,6 +995,7 @@ vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?encryption=none&ty
 vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox&encryption=none#%40vpn_fortuna
 vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android#%40vpn_fortuna
 vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?security=tls&sni=s4.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#%40vpn_fortuna
+vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?&security=tls&fp=chrome&sni=s4.24buratino.ru&type=grpc&serviceName=&mode=gun#%40vpn_fortuna
 vless://ba373a70-295f-482d-a471-8bc17b54e23b@46.28.67.210:443?sni=foxbramble.xyz&type=grpc&serviceName=neurex&fp=firefox&security=tls#%40vpn_fortuna
 vless://ba373a70-295f-482d-a471-8bc17b54e23b@79.141.166.81:443?sni=hazelforge.xyz&type=grpc&serviceName=neurex&fp=firefox&security=tls#%40vpn_fortuna
 vless://ba373a70-295f-482d-a471-8bc17b54e23b@79.141.174.144:443?sni=seb.899themes.pro&type=grpc&serviceName=neurex&fp=firefox&security=tls#%40vpn_fortuna
@@ -1025,7 +1026,6 @@ vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?security=tls&sni=p
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http%2F1.1&fp=edge&type=grpc#%40vpn_fortuna
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#%40vpn_fortuna
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#%40vpn_fortuna
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#%40vpn_fortuna
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=45.145.56.78#%40vpn_fortuna
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#%40vpn_fortuna
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&type=grpc&security=tls&mode=gun&sni=45.145.56.78&alpn=http/1.1#%40vpn_fortuna
@@ -1250,6 +1250,7 @@ vless://f047f640-7345-470b-a312-eed16247a8c5@185.146.173.94:2087?security=tls&sn
 vless://f056cf04-3b9d-4b2b-931c-d9927d13bde8@198.41.209.2:8443?mode=gun&security=tls&encryption=none&alpn=h2,http/1.1&authority=gard.starmc.ir&fp=firefox&type=grpc&serviceName=%40metavpnn&sni=gard.starmc.ir#%40vpn_fortuna
 vless://f0a44f8f-c01f-490c-a6eb-29106a2509a4@3.143.235.221:32252/?type=grpc&encryption=none&flow=&serviceName=www.bing.com&security=tls&sni=3.143.235.221&allowInsecure=1#%40vpn_fortuna
 vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc#%40vpn_fortuna
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?type=grpc&security=tls&fp=firefox&sni=xcterm.com&mode=gun&serviceName=xcterm.de#%40vpn_fortuna
 vless://f21bd1f1-e293-40a0-974b-8825eaf89e66@104.21.69.44:2083?&security=tls&sni=dlqz.meysaam.com&type=grpc&serviceName=&mode=gun#%40vpn_fortuna
 vless://f26122cc-07bb-4cc8-e854-d9cae451baaa@45.85.118.81:2087?type=grpc&encryption=none&flow=&security=tls&sni=gp.mrclothshop.fun#%40vpn_fortuna
 vless://f26122cc-07bb-4cc8-e854-d9cae451baaa@45.85.118.81:2087/?type=grpc&encryption=none&flow=&security=tls&sni=gp.mrclothshop.fun#%40vpn_fortuna
@@ -1259,6 +1260,7 @@ vless://f26122cc-07bb-4cc8-e854-d9cae451baaa@45.85.119.01:2087?type=grpc&encrypt
 vless://f26122cc-07bb-4cc8-e854-d9cae451baaa@45.85.119.01:2087/?type=grpc&encryption=none&flow=&security=tls&sni=gp.mrclothshop.fun#%40vpn_fortuna
 vless://f2c7d3eb-ab76-4cd0-a2e7-b59cdcdcdc95@188.114.97.6:443?mode=gun&security=tls&encryption=none&alpn=h2%2Chttp%2F1.1&authority=nl1.v2vless.xyz&fp=chrome&type=grpc&serviceName=vless-grpc&sni=nl1.v2vless.xyz#%40vpn_fortuna
 vless://f2c907b9-0c2f-4e5c-ac41-62312e3e70b3@adgof.mgodping12.xyz:2087?mode=multi&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=grpc&allowInsecure=0#%40vpn_fortuna
+vless://f30933ad-d91d-4342-966f-b674d26b26b2@dl3.arta20.site:443?&security=tls&type=grpc&serviceName=&mode=gun#%40vpn_fortuna
 vless://f46ad8d7-f22c-40fc-d0b2-5db602a6d815@82.165.77.122:2083/?type=grpc&encryption=none&security=tls&sni=vkvd127.mycdn.me&fp=chrome&packetEncoding=xudp#%40vpn_fortuna
 vless://f4a16e97-d212-4693-aca6-156e7ae21d28@222.167.237.177:443?&security=tls&fp=chrome&sni=myrtle-sound.cdn.cachefleet.com&type=grpc&serviceName=&mode=gun#%40vpn_fortuna
 vless://f4bf5e01-b8c5-47d7-a83e-b93b094f96b6@104.18.42.238:2053?type=grpc&encryption=none&flow=&security=tls&sni=connectingno.technewspaper.store&alpn=h2%2Chttp...#%40vpn_fortuna
