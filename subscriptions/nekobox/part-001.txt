@@ -108,7 +108,7 @@ hy2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=1&securi
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20c96f98e041854045
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20696370018fce619a
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20434e3b690e2b18e6
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20315cc37e4024493b
+hy2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20315cc37e4024493b
 hy2://0495fe07-c7fe-4af6-9827-069b32457110@107.172.235.75:47443?insecure=1&sni=dxobg4azmk.gafnode.sbs#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2029e8a4ddc50b1150
 hy2://0495fe07-c7fe-4af6-9827-069b32457110@151.249.104.35:34623?insecure=1&sni=dxobg4azmk.gafnode.sbs#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20b4ef05ecfe7365ce
 hy2://0495fe07-c7fe-4af6-9827-069b32457110@151.249.104.35:34623?insecure=1&sni=monitor.tgju.org#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%205bce0382ee72aee4
@@ -444,6 +444,8 @@ hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@replay.wwwinternetv
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@replay.wwwinternetvideo.click:443/?insecure=1&sni=replay.wwwinternetvideo.click#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2073de33e110d32e9a
 hysteria2://26a4d668-904e-4fe9-874c-66860c593549@177.3.221.167:443?insecure=1&sni=de-reserv.alderfield.apruxdomain.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2061611adf6fac7a79
 hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?sni=pl-reserv.alderfield.apruxdomain.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%205dedb170297a38fd
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.126:52446?sni=api.push.apple.com&obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20792e09987f1c0742
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.80:52446?insecure=1&sni=api.push.apple.com&obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2053da588137ab0629
 hy2://28c05d48e2f470d07a4c392c9bd43849@[2a0d:5940:44:301::]:443?sni=jostar-data.nl#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20163fcc48be46b508
 hy2://29221c3e-b3e9-4297-a50d-bf85a2bed80b@151.249.104.35:34623?insecure=1&sni=iplocation.net#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%207323b0938776db69
 hy2://298e4dd5-37b2-4021-9867-490b829cd646@151.249.104.35:34623?insecure=1&sni=jquery.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%200e3630a6eecda1f2
@@ -493,8 +495,6 @@ hy2://2d068322-b0e3-4c35-991e-58d46d8775f8@ynb.441122.xyz:443/?mport=40001-50000
 hy2://2d068322-b0e3-4c35-991e-58d46d8775f8@ynn.441166.xyz:443/?mport=40001-50000&insecure=1&sni=ynn.441166.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20fe5ff1f3551cb9c8
 hy2://2d068322-b0e3-4c35-991e-58d46d8775f8@yup.441122.xyz:443/?mport=40001-50000&insecure=1&sni=yup.441122.xyz#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2029d147bf3c163631
 hysteria2://2d2548a46099c0f2c968954c4c0a8fea7705068ef989160005c6cc47d295de07@172.232.149.212:31443?sni=api.push.apple.com&obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&insecure=1#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%204c79e9c26c065aae
-hysteria2://2d2548a46099c0f2c968954c4c0a8fea7705068ef989160005c6cc47d295de07@172.232.149.212:31443?insecure=1&sni=api.push.apple.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20bc756873de94e84d
 hy2://2d347be7-909b-4410-af92-95a1abf7e531@129.151.220.170:35000?insecure=1&sni=www.apple.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%201167dcd812bfe848
 hy2://2d347be7-909b-4410-af92-95a1abf7e531@129.151.242.47:35000?insecure=1&sni=www.apple.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2029616eb83ffd9703
 hy2://2d347be7-909b-4410-af92-95a1abf7e531@129.151.249.89:35000?insecure=1&sni=www.apple.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%2029eccf769e0ddc40
-hy2://2d347be7-909b-4410-af92-95a1abf7e531@129.154.233.123:35000?insecure=1&sni=api.push.apple.com#%40vpn_fortuna%20%7C%20HYSTERIA2%20%7C%20c5b2d546abadb674
