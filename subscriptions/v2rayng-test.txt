@@ -2,7 +2,6 @@ vless://00000000-0000-0000-0000-000000000000@1.1.1.1:443?path=/?TELEGRAM--v2ray_
 vless://00000000-0000-0000-0000-000000000000@1.1.1.1:443?encryption=none&security=tls&type=ws&host=1.1.1.1&path=/&sni=1.1.1.1#%40vpn_fortuna
 vless://00000000-0000-0000-0000-000000000000@127.0.0.1:443?security=none&type=ws&path=/#%40vpn_fortuna
 vless://00000000-0000-0000-0000-000000000000@47.77.216.98:443?type=tcp&security=reality&fp=firefox&pbk=gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs&sid=6855792d0b9093d4&sni=www.bing.com#%40vpn_fortuna
-vless://00000000-0000-0000-0000-000000000000@47.77.216.98:443?security=reality&sni=www.bing.com&fp=firefox&pbk=gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs&sid=6855792d0b9093d4#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&amp;encryption=none&amp;insecure=0&amp;headerType=none&amp;type=tcp&amp;allowInsecure=0&amp;sni=aszbk-ru-78dc.my-fade.cloud#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?encryption=none&security=tls&sni=aszbk-ru-78dc.my-fade.cloud&fp=chrome&packetEncoding=xudp#%40vpn_fortuna
@@ -11,6 +10,7 @@ vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?allowInsecure=0&alpn=http/1.1&fp=chrome&host=cdn.dobrotogether.fun&path=/session-ws&security=tls&sni=cdn.dobrotogether.fun&type=ws#%40vpn_fortuna
+vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443?&security=tls&fp=chrome&sni=cdn.dobrotogether.fun&type=ws&headerType=none&host=cdn.dobrotogether.fun&path=%2Fsession-ws#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@91.215.42.128:443/?type=ws&encryption=none&flow=&host=cdn.dobrotogether.fun&path=%2Fsession-ws&security=tls&sni=cdn.dobrotogether.fun&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@95.129.236.176:443?security=tls&sni=cdn.playremote.stream&type=ws&host=cdn.playremote.stream&path=%2Fsession-ws&fp=chrome&alpn=http%2F1.1&encryption=none#%40vpn_fortuna
 vless://00000000-0000-0001-0000-000000000000@95.129.236.176:443?security=tls&sni=cdn.playremote.stream&type=ws&host=cdn.playremote.stream&path=%2Fsession-ws&fp=chrome&alpn=http%2F1.1#%40vpn_fortuna
@@ -75,11 +75,10 @@ vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.6.18:443/?type=ws&encryption
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.7.18:443?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&path=%2FJOKERRVPN_BIA_CHANEL%40JOKERRVPN&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=random#%40vpn_fortuna
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@104.26.7.18:443/?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&path=%2FJOKERRVPN_BIA_CHANEL%40JOKERRVPN&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=random#%40vpn_fortuna
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
-vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443?security=tls&alpn=http/1.1&encryption=none&host=albedoalbedochan.violetchaan.ip-ddns.com&fp=random&type=ws&sni=albedoalbedochan.violetchaan.ip-ddns.com#%40vpn_fortuna
 vless://004ba5d4-d448-4960-a762-e5190ab415f2@www.indyskipass.com:443/?type=ws&encryption=none&flow=&host=albedoalbedochan.violetchaan.ip-ddns.com&security=tls&sni=albedoalbedochan.violetchaan.ip-ddns.com&alpn=http%2F1.1&fp=chrome#%40vpn_fortuna
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?path=/vl/uS3nCneDSYbdF04CAp?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=f2AU50vwMiGE9OFTDa.NEtiZO14.WORkERs.DEv#%40vpn_fortuna
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@104.21.18.141:443?&security=tls&fp=chrome&sni=f2au50vwmige9oftda.netizo14.workers.dev&type=ws&headerType=none&host=f2au50vwmige9oftda.netizo14.workers.dev&path=%2Fvl%2FuS3nCneDSYbdF04CAp%3Fed#%40vpn_fortuna
-vless://0050dd81-65fb-439c-abf6-c4c609205c44@172.67.182.80:443?path=/vl/e0BN8sjMhlKHJo6UNGRwuI3kOb1I%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET%3Fed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=F2aU50vwmIGE9oFtda.netIZO14.WOrkErs.Dev#%40vpn_fortuna
+vless://0050dd81-65fb-439c-abf6-c4c609205c44@172.67.182.80:443?path=%2Fvl%2Fe0BN8sjMhlKHJo6UNGRwuI3kOb1I%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET%3Fed&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=f2au50vwmige9oftda.netizo14.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=F2aU50vwmIGE9oFtda.netIZO14.WOrkErs.Dev#%40vpn_fortuna
 vless://0050dd81-65fb-439c-abf6-c4c609205c44@172.67.182.80:443?path=/vl/e0BN8sjMhlKHJo6UNGRwuI3kOb1I?ed#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@104.16.0.0:8080?path=%2F&security=none&encryption=none&host=tr-cd.sublink-vip2.com&type=ws#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@151.101.109.223:80?type=ws&encryption=none&host=max-gb1.global.ssl.fastly.net&path=%2F#%40vpn_fortuna
@@ -98,3 +97,4 @@ vless://0058c215-ab1e-400c-a403-b5b2fda7e846@178.104.29.84:2096/?type=grpc&encry
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@178.105.239.144:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@199.232.197.131:80?&security=tls&sni=max-gb1.global.ssl.fastly.net&type=ws&headerType=none&host=max-gb1.global.ssl.fastly.net&path=%2F#%40vpn_fortuna
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@46.225.239.50:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%40vpn_fortuna
+vless://0058c215-ab1e-400c-a403-b5b2fda7e846@fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop:2095/?type=tcp&encryption=none&sni=www.speedtest.net&fp=chrome&security=reality&pbk=9nvQaypTgq2UZ_9wSUctYxStDRWNJqe3o9evmKc5UBE&sid=bc348c28dbc7b9f5#%40vpn_fortuna
